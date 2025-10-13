@@ -63,7 +63,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 > **Your Legendary Gay Sex Life Dashboard** - The most EXTRA Progressive Web App for logging, tracking, and absolutely SERVING your intimate adventures with complete discretion and the most ICONIC analytics this side of Fire Island.
 
-[![Gay AF](https://img.shields.io/badge/Gay-AF-rainbow)](/) [![iPhone Exclusive](https://img.shields.io/badge/iPhone-Only-pink)](/) [![Privacy First](https://img.shields.io/badge/Privacy-First-green)](/) [![Offline Slay](https://img.shields.io/badge/Offline-Slay-blue)](/) [![PWA Queen](https://img.shields.io/badge/PWA-Queen-purple)]()
+[![Gay AF](https://img.shields.io/badge/Gay-AF-rainbow)](/) [![iPhone Exclusive](https://img.shields.io/badge/iPhone-Only-pink)](/) [![Privacy First](https://img.shields.io/badge/Privacy-First-green)](/) [![Offline Slay](https://img.shields.io/badge/Offline-Slay-blue)](/) [![PWA Queen](https://img.shields.io/badge/PWA-Queen-purple)]() [![Gay Safety Audit](https://img.shields.io/badge/Gay%20Safety-PENDING%20FIRST%20RUN-blue)](docs/SAFETY-AUDIT.md)
 
 ## 🎯 Overview
 
@@ -200,6 +200,145 @@ Final Score = (0.35 × Frequency) + (0.25 × Recency) + (0.30 × Quality) + (0.1
 2. **✈️ Go Offline**: Airplane mode, still works perfectly
 3. **💾 Regular Backups**: Export encrypted backups monthly
 4. **🧹 Clean Slate**: Wipe data anytime, no recovery possible
+
+---
+
+## 💾 **Backup & Restore Guide**
+
+> **⚠️ CRITICAL**: Your data lives ONLY on your gayphone. No cloud backup = data loss if your phone dies. Back that shit up regularly!
+
+### 📤 **Creating Backups**
+
+#### **🔹 Quick Backup (5 seconds)**
+1. **Open Settings** → **Data Management**
+2. **Tap "Export Data"** (or "Share Data" on iPhone)
+3. **Choose format**: JSON (complete) or CSV (spreadsheet-friendly)
+4. **Save to Files app** or **AirDrop to Mac/iPad**
+
+#### **🔸 Encrypted Backup (Recommended)**
+1. **Settings** → **Data Management** → **Export Data**
+2. **Check "Encrypt Backup"** checkbox
+3. **Enter strong password** (write it down somewhere safe!)
+4. **Export** → Creates password-protected file
+5. **Store in iCloud Drive, Dropbox, or email to yourself**
+
+#### **🏳️‍🌈 Pro Gay Tips:**
+- **Monthly Ritual**: Export on the 1st of every month
+- **Discrete Names**: Save as "fitness_data_oct25.json" not "gay_sex_log.json"
+- **Multiple Locations**: iCloud + Google Drive + email backup
+- **Before Major Updates**: Always backup before app updates
+
+### 📥 **Restoring Backups**
+
+#### **🔹 Fresh Install Restore**
+1. **Install app** on new gayphone
+2. **Settings** → **Data Management** → **Import Data**
+3. **Select backup file** from Files app
+4. **Enter password** (if encrypted)
+5. **Tap "Import"** → All your legendary data is back!
+
+#### **🔸 Partial Restore (Add to existing data)**
+1. **Current data stays intact**
+2. **Import process adds** new encounters and friends
+3. **Duplicates are detected** and handled automatically
+4. **Review imported data** in Timeline
+
+#### **⚠️ Emergency Restore Process:**
+```
+Phone died/stolen → New iPhone → Download app → 
+Import backup → Back in business in 2 minutes
+```
+
+### 📋 **What Gets Backed Up**
+
+#### **✅ Included in Backup:**
+- **All Encounters**: Every legendary session with full details
+- **Friend Profiles**: Names, photos, notes, health data, hosting info
+- **Interaction Types**: Your custom sexual activities list
+- **App Settings**: Scoring weights, themes, default values
+- **Security Settings**: PIN/biometric preferences (not actual PIN)
+
+#### **❌ NOT Included in Backup:**
+- **Actual PIN/Passwords**: You'll need to reset security on new device
+- **Analytics Settings**: Privacy choice resets to default (disabled)
+- **Cached Images**: Photos may need re-adding
+- **Session Tokens**: You'll need to unlock the app fresh
+
+### 🔄 **Backup Formats Explained**
+
+#### **📁 JSON Format (Recommended)**
+- **Complete Data**: Everything with full structure
+- **Re-importable**: Perfect restore capability
+- **File Size**: Larger but comprehensive
+- **Best For**: Moving between devices, full backups
+
+#### **📊 CSV Format**
+- **Spreadsheet Friendly**: Open in Excel/Numbers
+- **Analysis Ready**: Create your own charts and stats
+- **Limited Restore**: Can't import back into app
+- **Best For**: Data analysis, sharing with partners
+
+#### **🔐 Encrypted Format**
+- **Password Protected**: AES-256 encryption
+- **Secure Storage**: Safe for cloud storage
+- **Discrete**: Looks like any encrypted file
+- **Best For**: Regular backups, shared storage
+
+### 🚨 **Backup Best Practices**
+
+#### **🎯 The Gay Backup Strategy**
+```
+Weekly: Quick JSON export to iCloud
+Monthly: Encrypted backup to multiple locations  
+Before Travel: Backup to laptop/iPad
+Before App Updates: Always backup first
+Before Phone Upgrade: Multiple backups everywhere
+```
+
+#### **💡 Storage Recommendations**
+- **iCloud Drive**: Automatic sync across Apple devices
+- **Google Drive**: Free 15GB, accessible anywhere
+- **Dropbox**: Reliable but limited free space
+- **Email Yourself**: Encrypted files as attachments
+- **USB Drive**: Physical backup for paranoid queens
+
+#### **🔒 Security Considerations**
+- **Encrypted Backups**: Use for cloud storage
+- **Strong Passwords**: 12+ characters with symbols
+- **Backup Locations**: Never store password with backup file
+- **Regular Testing**: Restore test backups occasionally
+- **Discrete Naming**: "workout_log.json" not "sex_diary.json"
+
+### 📱 **Platform-Specific Tips**
+
+#### **🍎 iPhone (Primary Platform)**
+- **Files App Integration**: Smooth export/import experience
+- **AirDrop**: Quick transfer to Mac/iPad for safekeeping
+- **iCloud Drive**: Automatic backup sync with encryption
+- **Shortcuts App**: Automate monthly backup reminders
+
+#### **💻 **Mac Backup Storage**
+- **Download backups**: via AirDrop from iPhone
+- **Time Machine**: Include backup folder in system backups
+- **External Drive**: Keep encrypted backups on separate drive
+- **Cloud Sync**: Upload to multiple cloud services
+
+### 🆘 **Disaster Recovery**
+
+#### **😱 "My Phone Died" Recovery**
+1. **Get new iPhone** (the gayphone, obviously)
+2. **Download Encounter Ledger** from your browser
+3. **Add to home screen** 
+4. **Import latest backup** from iCloud/email/wherever
+5. **Reset PIN/biometrics** (security doesn't transfer)
+6. **Review imported data** for completeness
+7. **Resume legendary tracking** like nothing happened
+
+#### **🔥 "I Fucked Up" Recovery**
+- **Accidentally deleted data?** Import latest backup (overwrites nothing)
+- **App corrupted?** Clear app data, fresh install, import backup
+- **Wrong import?** Export current data, clear all, import correct backup
+- **Lost password?** Encrypted backup is unrecoverable (sorry queen)
 
 ---
 
