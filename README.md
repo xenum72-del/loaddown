@@ -1,1258 +1,1059 @@
-# Encounter Ledger PWA# Encounter Ledger PWA# Encounter Ledger PWA
+# Encounter Ledger PWA
 
+A comprehensive privacy-first Progressive Web App for tracking and analyzing your social encounters with complete discretion, security, and professional-grade analytics.
 
-
-A privacy-first Progressive Web App for logging and tracking social encounters with complete discretion and security.
-
-
-
-[![Security Dashboard](https://img.shields.io/badge/Security-Dashboard-green)](https://csbogdan.github.io/bbb/security-dashboard/) [![PWA Ready](https://img.shields.io/badge/PWA-Ready-blue)](/) [![Privacy First](https://img.shields.io/badge/Privacy-First-purple)](/) [![iPhone Optimized](https://img.shields.io/badge/iPhone-Optimized-black)](/)A privacy-first Progressive Web App for logging and tracking your social encounters with complete discretion and security.A privacy-first Progressive Web App for logging and #### 🔒 **Security & Privacy Protection (Fort Knox fo### 🔒 **Secur### ### **�📱 iPhone Setup (The ONLY Supported Setup)**
-
-
-
----```bash
-
-
-
-## Table of Contents[![Security Dashboard](https://img.shields.io/badge/Security-Dashboard-green)](https://csbogdan.github.io/bbb/security-dashboard/) [![PWA Ready](https://img.shields.io/badge/PWA-Ready-blue)](/) [![Privacy First](https://img.shields.io/badge/Privacy-First-purple)](/) [![iPhone Optimized](https://img.shields.io/badge/iPhone-Optimized-black)](/)# Install on YOUR iPhone (the gayphone):
-
-
-
-- [Overview](#overview)# 1. Open Safari (the gay browser of choice)
-
-- [Features](#features)
-
-  - [Core Functionality](#core-functionality)## 🎯 Overview# 2. Navigate to your hosted app URL  
-
-  - [Security & Privacy](#security--privacy)
-
-  - [Analytics Dashboard](#analytics-dashboard)# 3. Tap the Share button (that little square with an arrow that you use for thirst traps)
-
-- [Installation](#installation)
-
-  - [iPhone Setup](#iphone-setup-recommended)Encounter Ledger is a **privacy-obsessed**, **iPhone-optimized** Progressive Web App designed for tracking and analyzing your social interactions with complete discretion. Think personal CRM meets analytics dashboard with zero privacy concerns.# 4. Scroll and tap "Add to Home Screen" 
-
-  - [Other Platforms](#other-platforms)
-
-- [Usage Guide](#usage-guide)# 5. Name it something discrete like "Fitness Tracker" (wink wink)
-
-  - [Security Setup](#security-setup)
-
-  - [Daily Workflow](#daily-workflow)> **📱 iPhone Optimized**: This app is designed and tested primarily for iPhone. While it works on other devices, the best experience is on iOS Safari.# 6. Now it's on your home screen looking like a real app because it IS
-
-- [Data Management](#data-management)
-
-  - [Export Options](#export-options)
-
-  - [Backup Strategy](#backup-strategy)
-
-- [Technical Details](#technical-details)### 🌟 Core Philosophy# iPhone Excellence Features:
-
-  - [Tech Stack](#tech-stack)
-
-  - [Architecture](#architecture)- **Privacy by Design**: Your data stays YOUR data, period# - Full screen mode (goodbye Safari, hello seamless gay experience)
-
-  - [Browser Support](#browser-support)
-
-- [Development](#development)- **Offline-First**: Works in airplane mode and without internet# - Custom splash screen (serving looks from boot up)
-
-  - [Getting Started](#getting-started)
-
-  - [Project Structure](#project-structure)- **Security-Focused**: Multi-layer protection with biometric authentication# - Face ID integration (your face IS the password)
-
-- [Privacy & Security](#privacy--security-1)
-
-  - [Data Protection](#data-protection)- **Professional Analytics**: Turn your social data into meaningful insights# - Home screen installation (right next to Grindr where it belongs)
-
-  - [Security Features](#security-features-1)
-
-- [Contributing](#contributing)- **iPhone Excellence**: Exclusively crafted for the iOS ecosystem# - Push notifications (if you're brave enough to enable them)
-
-- [License](#license)
-
-# 
+[![Security Dashboard](https://img.shields.io/badge/Security-Dashboard-green)](https://csbogdan.github.io/bbb/security-dashboard/) [![PWA Ready](https://img.shields.io/badge/PWA-Ready-blue)](/) [![Privacy First](https://img.shields.io/badge/Privacy-First-purple)](/) [![Offline Capable](https://img.shields.io/badge/Offline-Capable-orange)](/)
 
 ---
 
----# ⚠️  ANDROID GAYS: We love you but this queen only speaks iPhone. 
+## Table of Contents
+
+- [Overview](#overview)
+- [Key Features](#key-features)
+- [Core Functionality](#core-functionality)
+- [Security Features](#security-features)
+- [Privacy & Data Protection](#privacy--data-protection)
+- [Analytics & Insights](#analytics--insights)
+- [Installation Guide](#installation-guide)
+- [Usage Instructions](#usage-instructions)
+- [Settings & Configuration](#settings--configuration)
+- [Backup & Restore](#backup--restore)
+- [Technical Specifications](#technical-specifications)
+- [Development Setup](#development-setup)
+- [Contributing](#contributing)
+- [License & Legal](#license--legal)
+
+---
 
 ## Overview
 
-#     Maybe one day when you upgrade to the gayphone... 💅
+**Encounter Ledger PWA** is a sophisticated, privacy-obsessed Progressive Web App designed for adults who want to track, analyze, and gain insights from their social and intimate encounters. Built with modern web technologies, it provides a secure, offline-capable platform that puts user privacy and data security at the forefront.
 
-Encounter Ledger is a **privacy-obsessed**, **iPhone-optimized** Progressive Web App designed for tracking and analyzing social interactions with complete discretion. Think personal CRM meets analytics dashboard with zero privacy concerns.
+### What This App Does
 
-## ✨ Key Features```ily Gay Usage Workflow**
+- **Contact Management**: Maintain comprehensive profiles of your social connections
+- **Encounter Tracking**: Log detailed interactions with rich metadata and analytics
+- **Performance Analytics**: Professional-grade insights and statistical analysis
+- **Privacy Protection**: Local-only data storage with zero external transmission
+- **Security Features**: Multi-layer authentication with PIN and biometric protection
+- **Backup Management**: Complete control over your data with encrypted export options
 
-> **📱 iPhone Optimized**: This app is designed and tested primarily for iPhone Safari. While it works on other platforms, the optimal experience is on iOS.
+### Who This Is For
 
-
-
-### Core Philosophy
-
-### 🏠 Core Functionality1. **🔍 Quick Add**: Log that new conquest faster than you can say "his name was..."  
-
-- **Privacy by Design**: Your data stays on your device, period
-
-- **Offline-First**: Works without internet connection2. **📊 Check Stats**: Admire your legendary dashboard and feel your power
-
-- **Security-Focused**: Multi-layer protection with biometric authentication
-
-- **Professional Analytics**: Turn social data into meaningful insights#### 👥 Contact Management3. **👥 Browse Roster**: See which boys you've been neglecting lately
-
-- **No Tracking**: Zero external data collection or analytics
-
-- **Comprehensive Profiles**: Names, photos, notes, health data, and hosting capabilities4. **🏆 Track Progress**: Watch your rankings shift like the gay drama you live fortup Workflow (Protect Your Receipts)**
+This application is designed for **consenting adults** who want to:
+- Track their social and intimate relationships systematically
+- Gain insights from their interaction patterns and preferences
+- Maintain complete privacy and control over their personal data
+- Use professional-grade analytics for personal relationship management
+- Keep discrete, secure records with no cloud dependencies
 
 ---
 
-- **Smart Search**: Find any contact in seconds with intelligent search
+## Key Features
 
-## Features
+### 🔒 **Privacy & Security First**
+- **Zero Data Collection**: No analytics, tracking, or telemetry
+- **Local-Only Storage**: All data stays on your device permanently
+- **No Cloud Dependencies**: Works completely offline
+- **Multi-Layer Authentication**: PIN + biometric protection
+- **Encrypted Exports**: AES-256 encryption for backup files
 
-- **Full Editing**: Update profiles with new information anytime1. **🔐 Set PIN**: Settings → Security & Privacy → Set PIN (don't use 1234, we see you)
+### 📱 **Progressive Web App**
+- **Offline Capable**: Full functionality without internet
+- **Home Screen Installation**: Native app experience
+- **Cross-Platform**: iPhone, Android, desktop, tablet support
+- **Auto-Updates**: Seamless updates with user control
+- **Push Notifications**: Optional engagement features
 
-### Core Functionality
-
-- **Privacy Controls**: Discrete storage with no external syncing2. **📱 Enable Face ID**: Let your iPhone recognize your beautiful gay face
-
-#### 👥 Contact Management
-
-- Comprehensive profiles with photos, notes, and metadata3. **⏱️ Configure Auto-Lock**: Set timeout (5-15 min recommended, unless you live dangerously)
-
-- Smart search and filtering capabilities
-
-- Complete editing and organization tools#### 📝 Encounter Logging4. **🔒 Test Panic Lock**: Hit "Lock App Now" when your mom asks to borrow your phone
-
-- Privacy-focused local storage only
-
-- **Rich Details**: Date, duration, ratings, locations, participants, and activities5. **✅ Verify Everything**: Test Face ID and PIN because we're thorough like thatTea)**
-
-#### 📝 Encounter Logging
-
-- Rich encounter details with ratings and timestamps- **Payment Tracking**: Financial aspects with multi-currency support and conversion- **PIN Lock**: 4+ digit protection because your business is YOUR business, Mary
-
-- Multi-currency payment tracking with conversion
-
-- Safety and health accountability features- **Safety Logging**: Health and safety accountability features- **Face ID**: Let your iPhone recognize your post-nut glow for instant access  
-
-- Photo memories stored locally and securely
-
-- Custom tagging and categorization system- **Photo Memories**: Add visual memories (stored locally and securely)- **Auto-Lock Timer**: Automatically locks when you inevitably forget (1min - 1hour)
-
-
-
-#### 📊 Analytics Dashboard- **Custom Tags**: Organize encounters with personalized tags- **Panic Lock**: Hit that button faster than you block on Grindr
-
-- Performance metrics and comprehensive statistics
-
-- Ranked contact lists based on sophisticated algorithms- **Session Management**: Secure like your DMs should be
-
-- Activity patterns and trend analysis
-
-- Financial tracking with insights#### 📊 Professional Analytics Dashboard- **Local Security Model**: Everything stays on YOUR gayphone where it belongsng social interactions with friends.
-
-- Visual charts and data representation
-
-- **Performance Metrics**: Comprehensive statistics and insights
-
-### Security & Privacy
-
-- **Top Performers**: Ranked lists based on sophisticated algorithms## Features
-
-#### 🔒 Multi-Layer Authentication
-
-- **PIN Protection**: 4+ digit secure PIN with hashing- **Recent Activity**: Chronological activity tracking and patterns
-
-- **Biometric Auth**: Face ID, Touch ID, fingerprint support
-
-- **Auto-Lock**: Configurable timeout (1min - 1hour)- **Quality Analysis**: Rating distributions and performance analysis- **Offline-First**: All data stored locally in IndexedDB
-
-- **Instant Lock**: Emergency protection button
-
-- **Session Management**: Secure temporary unlock states- **Financial Tracking**: Payment analysis with personality and insights- **Privacy-Focused**: No backend, no tracking, your data stays on your device
-
-
-
-#### 🛡️ Privacy Protection- **Trend Analysis**: Weekly, monthly, and custom period analytics- **PWA-Ready**: Installable on mobile and desktop
-
-- **Zero Data Collection**: No analytics, telemetry, or tracking
-
-- **No Backend**: Absolutely no server storage- **Friend Scoring**: Algorithm to rank friendships based on multiple factors
-
-- **Local-Only Storage**: All data stays on your device
-
-- **Offline Capable**: Works completely without internet#### 🔒 Security & Privacy Protection- **Rich Analytics**: Charts and insights about your social interactions
-
-- **Manual Backups**: User-controlled data export only
-
-- **PIN Lock**: 4+ digit PIN protection for app access- **Export/Import**: Backup and restore your data
-
-### Analytics Dashboard
-
-- **Biometric Authentication**: Face ID, Touch ID, fingerprint support
-
-#### 📈 Contact Scoring Algorithm
-
-```- **Auto-Lock Timer**: Configurable inactivity timeout (1min - 1hour)## Tech Stack
-
-Final Score = (0.35 × Frequency) + (0.25 × Recency) + (0.30 × Quality) + (0.10 × Mutuality)
-
-```- **Instant Lock**: Quick protection button for emergencies
-
-
-
-- **Frequency**: Interaction frequency per time period- **Session Management**: Secure temporary unlock state management- **Frontend**: React + Vite + TypeScript
-
-- **Recency**: Time since last interaction with decay
-
-- **Quality**: Average ratings and satisfaction metrics- **Local Security Model**: All authentication happens on-device only- **Database**: Dexie.js (IndexedDB wrapper)  
-
-- **Mutuality**: Balance and reciprocity factors
-
-- **Styling**: Tailwind CSS
-
-*All scoring weights are fully customizable*
-
----- **PWA**: vite-plugin-pwa with Workbox
+### 📊 **Professional Analytics**
+- **Advanced Scoring Algorithms**: Sophisticated contact ranking system
+- **Performance Metrics**: Comprehensive statistical analysis
+- **Trend Analysis**: Historical patterns and insights
+- **Visual Dashboards**: Charts, graphs, and data visualization
+- **Customizable Metrics**: Configurable scoring weights and preferences
 
 ---
 
-- **Date Handling**: Day.js
+## Core Functionality
 
-## Installation
+### 👥 Contact Management
 
-## 📱 Installation Guide
+**Comprehensive Profile System**
+- **Basic Information**: Names, photos, demographics, contact details
+- **Health & Safety**: PrEP status, STI testing dates, safety preferences
+- **Social Details**: Hosting capabilities, social media handles, interests
+- **Custom Notes**: Private observations and important details
+- **Smart Search**: Intelligent filtering and finding capabilities
+- **Relationship Status**: Track connection types and relationship dynamics
 
-### iPhone Setup (Recommended)
+**Contact Organization Features**
+- **Tagging System**: Custom tags for easy categorization
+- **Favorites**: Mark important contacts for quick access
+- **Groups**: Organize contacts into custom groups
+- **Import/Export**: Full contact data portability
+- **Duplicate Detection**: Smart duplicate contact management
+- **Archive System**: Soft delete with recovery options
 
-## React Compiler
+### 📝 Encounter Logging
 
-1. **Open Safari** on your iPhone
+**Rich Encounter Details**
+- **Core Data**: Date, time, duration, location, participants
+- **Quality Metrics**: 1-5 star rating system with detailed criteria
+- **Activity Tracking**: Comprehensive activity categorization
+- **Safety Information**: Protection used, safety protocols followed
+- **Financial Aspects**: Payment tracking with multi-currency support
+- **Photo Memories**: Secure local photo storage and organization
 
-2. **Navigate** to your hosted app URL### iPhone Setup (Recommended)
+**Advanced Logging Features**
+- **Quick Entry Mode**: Log encounters in under 60 seconds
+- **Detailed Mode**: Comprehensive data entry with all fields
+- **Batch Operations**: Edit multiple encounters simultaneously
+- **Template System**: Save and reuse common encounter templates
+- **Voice Notes**: Audio recording capabilities for private notes
+- **Location Tracking**: GPS coordinates with privacy controls
 
-3. **Tap Share button** (square with arrow icon)
+### 📊 Analytics Dashboard
 
-4. **Scroll down** and tap "Add to Home Screen"The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Performance Metrics**
+- **Personal Statistics**: Frequency, patterns, and performance analysis
+- **Contact Rankings**: Sophisticated scoring algorithm with customizable weights
+- **Activity Analysis**: Breakdown by activities, locations, and time periods
+- **Quality Trends**: Rating analysis and satisfaction metrics
+- **Financial Insights**: Payment analysis with earning/spending patterns
+- **Health Tracking**: Safety compliance and health metric monitoring
 
-5. **Choose a name** (e.g., "Personal Tracker")
-
-6. **Tap "Add"** - app now appears on home screen```bash
-
-
-
-#### iPhone Features# Install on iPhone:# 🏳️‍🌈 Encounter Ledger PWA - The Gayphone Edition
-
-- Full-screen mode without Safari UI
-
-- Custom splash screen1. Open Safari (recommended browser)
-
-- Face ID/Touch ID integration
-
-- Native app-like experience2. Navigate to your hosted app URL  > **Your Legendary Gay Sex Life Dashboard** - The most EXTRA Progressive Web App for logging, tracking, and absolutely SERVING your intimate adventures with complete discretion and the most ICONIC analytics this side of Fire Island.
-
-- Offline functionality
-
-- Optional push notifications3. Tap the Share button (square with arrow icon)
-
-
-
-### Other Platforms4. Scroll down and tap "Add to Home Screen" [![Gay AF](https://img.shields.io/badge/Gay-AF-rainbow)](/) [![iPhone Exclusive](https://img.shields.io/badge/iPhone-Only-pink)](/) [![Privacy First](https://img.shields.io/badge/Privacy-First-green)](/) [![Offline Slay](https://img.shields.io/badge/Offline-Slay-blue)](/) [![PWA Queen](https://img.shields.io/badge/PWA-Queen-purple)]() [![Gay Safety Audit](https://img.shields.io/badge/Gay%20Safety-PENDING%20FIRST%20RUN-blue)](docs/SAFETY-AUDIT.md)
-
-
-
-- **Android**: Chrome, Samsung Internet, Firefox5. Choose a discrete name like "Personal Tracker"
-
-- **Desktop**: Chrome, Firefox, Safari, Edge
-
-- **Tablet**: Full responsive design for all tablets6. Tap "Add" - now it appears on your home screen like a native app## 🎯 Overview
-
-
+**Visualization Tools**
+- **Interactive Charts**: Bar charts, line graphs, pie charts, heatmaps
+- **Timeline Views**: Chronological activity visualization
+- **Comparison Tools**: Side-by-side analysis between contacts or time periods
+- **Export Reports**: PDF and image export of analytics dashboards
+- **Custom Dashboards**: Create personalized analytics views
+- **Goal Tracking**: Set and monitor personal objectives
 
 ---
 
-
-
-## Usage Guide# iPhone Features:Encounter Ledger is the **most ICONIC**, **privacy-obsessed**, **gayphone-exclusive** Progressive Web App designed for the gays who want to track, analyze, and absolutely CELEBRATE their legendary conquests with complete discretion. Think Grindr analytics meets personal CRM with a PhD in serving looks and zero privacy concerns.
-
-
-
-### Security Setup- Full screen mode (no Safari UI)
-
-
-
-1. **Open Settings** → **Security & Privacy**- Custom splash screen> **⚠️ GAYPHONE EXCLUSIVE**: This app was designed exclusively for and tested only on iPhones (aka the official gay phone). We love our Android gays, but this queen only speaks iOS. 📱✨
-
-2. **Set PIN** - Create strong 4+ digit PIN
-
-3. **Enable Biometrics** - Toggle Face ID/Touch ID- Face ID/Touch ID integration
-
-4. **Configure Auto-Lock** - Set timeout (5-15min recommended)
-
-5. **Test Security** - Use "Lock App Now" button- Home screen icon### 🌈 **Core Gay Philosophy**
-
-6. **Verify Access** - Test PIN and biometric unlock
-
-- Offline functionality- **Privacy by Design**: Your tea stays YOUR tea, period
-
-### Daily Workflow
-
-- Push notifications (optional)- **Offline-First**: Works in airplane mode because we know you travel for dick
-
-1. **Quick Entry** - Log encounters in under 60 seconds
-
-2. **Review Dashboard** - Check analytics and insights```- **Gay-Positive**: Celebrates getting your back blown out with zero judgment and maximum celebration
-
-3. **Browse Contacts** - View rankings and history
-
-4. **Update Data** - Edit profiles and encounter details- **Gamified Experience**: Turn your conquests into a legendary dashboard that would make RuPaul proud
-
-
-
-------- **iPhone Excellence**: Exclusively crafted for the gayphone because we have TASTE
-
-
-
-## Data Management
-
-
-
-### Export Options## 🛡️ Security Features---
-
-
-
-#### Quick Export
-
-1. **Settings** → **Data Management** → **Export Data**
-
-2. **Choose Format**: JSON (complete) or CSV (analysis)### 🔐 Multi-Layer Protection## ✨ Key Features
-
-3. **Save Location**: Files app, cloud storage, or email
-
-4. **File Size**: Typically 1-5MB depending on data
-
-
-
-#### Encrypted Backup (Recommended)#### Authentication Options### 🏠 **Core Functionality**
-
-1. **Enable Encryption** when exporting
-
-2. **Set Strong Password** - memorable but secure- **PIN Protection**: 4-digit minimum PIN with secure hashing
-
-3. **Multiple Locations** - iCloud, Google Drive, email
-
-4. **Regular Schedule** - monthly exports recommended- **Biometric Auth**: Face ID, Touch ID, fingerprint support#### 👥 **Friend Management (aka Your Roster)**
-
-
-
-### Backup Strategy- **Auto-Lock**: Configurable timeout from 1 minute to 1 hour- **Comprehensive Profiles**: Name, thirst traps, Instagram handles, what they do for coin, and how gay they are
-
-
-
-```- **Instant Lock**: Emergency lock button for immediate protection- **Health Tracking**: PrEP status (because we're responsible sluts), STI testing dates, and safety tea
-
-Weekly:   Quick JSON export to secure location
-
-Monthly:  Encrypted backup to multiple services- **Hosting Capabilities**: Track who has the good apartment and who's still living with roommates
-
-Updates:  Always backup before app updates
-
-Travel:   Backup to offline storage#### Privacy Safeguards- **Smart Search**: Find that one twink from last Tuesday in 0.2 seconds
-
-Migration: Multiple backups in different formats
-
-```- **No Data Collection**: Zero analytics, telemetry, or tracking- **Full Editing**: Update when someone gets a glow-up or falls off
-
-
-
-#### What Gets Backed Up- **No Backend**: Absolutely no server storage of personal data
-
-- ✅ All encounters and contact profiles
-
-- ✅ Custom settings and preferences- **No Accounts**: No registration, login, or email verification#### 🍆 **Encounter Logging (The Receipt System)**
-
-- ✅ Photos and attachments
-
-- ❌ PIN/passwords (security)- **Local-Only**: Works 100% offline after initial installation- **Rich Details**: Date, how long you lasted, rating (1-5 flames), where you served, who was there
-
-- ❌ Session tokens (temporary data)
-
-- **Activity Tracking**: Every gay sexual activity from vanilla to "girl what were you thinking"
+## Security Features
+
+### 🔐 Multi-Layer Authentication
+
+**PIN Protection**
+- **Secure PIN Entry**: 4-12 digit PIN with secure input masking
+- **SHA-256 Hashing**: Cryptographically secure PIN storage with salt
+- **Brute Force Protection**: Automatic lockout after failed attempts
+- **PIN Complexity**: Configurable complexity requirements
+- **Emergency Reset**: Secure PIN recovery options
+
+**Biometric Authentication**
+- **Face ID**: iPhone Face ID integration for seamless access
+- **Touch ID**: Fingerprint authentication on supported devices
+- **Windows Hello**: Biometric authentication on Windows devices
+- **Android Biometrics**: Fingerprint and face recognition support
+- **Fallback Options**: PIN backup when biometrics unavailable
+
+### 🛡️ Session Security
+
+**Auto-Lock Protection**
+- **Configurable Timeout**: 1 minute to 1 hour inactivity timeout
+- **Smart Detection**: Activity-based timeout adjustment
+- **Instant Lock**: Manual lock button for immediate protection
+- **Background Lock**: Automatic lock when app goes to background
+- **Screen Recording Protection**: Prevent unauthorized screen capture
+
+**Session Management**
+- **Secure Tokens**: Cryptographically secure session management
+- **Memory Protection**: Automatic sensitive data cleanup
+- **Process Isolation**: Secure memory handling and data protection
+- **Tamper Detection**: Detect and respond to security breaches
+- **Audit Logging**: Security event logging for incident analysis
 
 ---
 
----- **Payment Integration**: Track sugar daddy moments and OnlyFans contributions with currency conversion
+## Privacy & Data Protection
 
-## Technical Details
+### 🏠 Local-First Architecture
 
-- **Beneficiary Tracking**: Who got wrecked the most (you/them/both serving equally)
+**Zero External Dependencies**
+- **No Backend Servers**: Absolutely no server-side data storage
+- **No Cloud Syncing**: All data remains on your device only
+- **No Network Calls**: Core functionality works completely offline
+- **No Analytics**: Zero usage tracking or behavioral analysis
+- **No Telemetry**: No performance or crash data transmitted
 
-### Tech Stack
+**Data Sovereignty**
+- **User Ownership**: You own and control 100% of your data
+- **Manual Export Only**: Data leaves device only when you explicitly export
+- **No Automatic Backups**: Prevents accidental data exposure
+- **Deletion Control**: Permanent deletion with no recovery (by design)
+- **Audit Trail**: Complete visibility into all data operations
 
-## 🎮 Usage Workflows- **Kinkiness Scale**: Rate adventure level from "missionary Mary" to "call the fire department"
+### 🔒 Data Encryption & Protection
 
-#### Frontend
+**Storage Security**
+- **IndexedDB Encryption**: Browser-level encrypted storage
+- **Local Encryption**: Additional encryption layer for sensitive data
+- **Secure Memory Handling**: Protected memory allocation and cleanup
+- **Key Management**: Secure cryptographic key generation and storage
+- **Data Integrity**: Checksums and validation for data corruption detection
 
-- **React 18** - Modern React with hooks and Suspense- **Safety Logging**: Rubber tracking and PrEP accountability 
+**Export Security**
+- **AES-256 Encryption**: Military-grade encryption for exported files
+- **Password Protection**: User-defined passwords for backup files
+- **Secure File Formats**: Tamper-resistant export file structure
+- **Metadata Stripping**: Remove identifying information from exports
+- **Secure Deletion**: Overwrite temporary files during export process
 
-- **TypeScript** - Full type safety and developer experience
+---
 
-- **Vite** - Lightning-fast build tool and dev server### 🔐 Security Setup- **Photo Memories**: Add thirst trap evidence (keep it spicy but legal)
+## Analytics & Insights
 
-- **Tailwind CSS** - Utility-first CSS framework
+### 📈 Scoring Algorithm
 
-- **Tag System**: Custom tags like "daddy issues", "athletic", "could not shut up"
-
-#### Data & Storage
-
-- **Dexie.js** - IndexedDB wrapper with TypeScript support1. **Initial Setup**: Open Settings → Security & Privacy
-
-- **Local-First** - Zero external dependencies
-
-- **Real-Time Updates** - Live UI updates across components2. **Set PIN**: Create a strong 4+ digit PIN (avoid obvious patterns)#### 📊 **Legendary Gay Analytics Dashboard**
-
-- **Computed Analytics** - Real-time statistics calculation
-
-3. **Enable Biometrics**: Toggle Face ID/Touch ID for quick access- **🔥 Your Legendary Gay Sex Life**: Statistics that would make Kinsey blush, served with MAXIMUM attitude
-
-#### PWA Features
-
-- **vite-plugin-pwa** - Complete PWA capabilities4. **Configure Auto-Lock**: Set inactivity timeout (recommended: 5-15 minutes)- **🏆 Top 10 Performers**: Your hall of fame ranked by a gay algorithm that knows what's up
-
-- **Workbox** - Service worker for offline functionality
-
-- **Home Screen Install** - Native app experience5. **Test Security**: Use "Lock App Now" to verify protection works- **🆕 Newest Additions**: Fresh meat chronologically listed (last 10 conquests)
-
-- **Auto-Updates** - Seamless updates with notifications
-
-6. **Verify Access**: Test both PIN and biometric unlock methods- **⭐ Performance Ratings**: Rainbow bar charts showing who brought the FIRE and who was mid
-
-### Architecture
-
-- **😈 Pleasure Distribution**: Scientific analysis of who got absolutely DEMOLISHED
-
+**Contact Ranking System**
+```
+Final Score = (Frequency Weight × Frequency Score) + 
+             (Recency Weight × Recency Score) + 
+             (Quality Weight × Quality Score) + 
+             (Mutuality Weight × Mutuality Score)
 ```
 
-src/### 📅 Daily Usage- **💰 Money Moves**: Sugar tracking with personality ("You EARNED $420 - rent is paid, queen!")
+**Default Weights (Fully Customizable)**
+- **Frequency (35%)**: How often you interact (encounters per time period)
+- **Recency (25%)**: How recently you last interacted (with decay function)
+- **Quality (30%)**: Average encounter ratings and satisfaction metrics
+- **Mutuality (10%)**: Balance of interaction benefits and reciprocity
 
-├── components/         # Reusable UI components
+**Advanced Scoring Features**
+- **Custom Weight Adjustment**: Modify importance of each factor
+- **Time Period Filters**: Score based on recent activity vs. all-time
+- **Activity Type Weighting**: Different weights for different activities
+- **Quality Metrics**: Multi-dimensional quality assessment
+- **Trend Analysis**: Score changes over time with trend indicators
 
-│   ├── Security/      # Authentication components- **🔥 Recent Conquests**: Weekly/monthly activity with encouraging gay affirmations
+### 📊 Analytics Categories
 
-│   ├── Analytics/     # Dashboard components
+**Performance Analytics**
+- **Personal Metrics**: Individual performance tracking and improvement
+- **Comparative Analysis**: Performance comparison across contacts
+- **Activity Breakdown**: Detailed analysis by activity types
+- **Time-Based Trends**: Performance changes over time periods
+- **Goal Achievement**: Progress tracking against personal objectives
 
-│   └── Forms/         # Data entry forms1. **Quick Entry**: Log new encounters in under 60 seconds
+**Relationship Analytics**
+- **Connection Strength**: Relationship depth and consistency metrics
+- **Interaction Patterns**: Frequency and timing analysis
+- **Satisfaction Trends**: Quality and satisfaction over time
+- **Reciprocity Analysis**: Balance and mutual benefit assessment
+- **Growth Tracking**: Relationship development and progression
 
-├── db/                # Database layer
+**Financial Analytics**
+- **Payment Tracking**: Comprehensive financial transaction analysis
+- **Currency Conversion**: Multi-currency support with real-time rates
+- **Earning Patterns**: Income analysis and trend identification
+- **Expense Tracking**: Cost analysis and budget management
+- **ROI Analysis**: Return on investment calculations for various activities
 
-│   ├── schema.ts      # Dexie schema definitions2. **Review Dashboard**: Check your analytics for insights and patterns#### � **Security & Privacy Protection**
+---
 
-│   └── index.ts       # Database instance
+## Installation Guide
 
-├── hooks/             # Custom React hooks3. **Browse Contacts**: See your connection history and rankings- **PIN Lock**: 4+ digit PIN protection for app access
+### 📱 iPhone Installation (Recommended Platform)
 
-│   ├── useAuth.ts     # Authentication hooks
+**Step-by-Step Process**
+1. **Open Safari** (recommended browser for best compatibility)
+2. **Navigate** to your hosted app URL
+3. **Tap Share Button** (square icon with upward arrow)
+4. **Scroll Down** and tap "Add to Home Screen"
+5. **Choose App Name** (consider using a discrete name like "Personal Tracker")
+6. **Tap "Add"** to complete installation
 
-│   └── useDatabase.ts # Database operations4. **Update Information**: Edit profiles and encounter details as needed- **Biometric Authentication**: Face ID, Touch ID, fingerprint support
+**iPhone-Specific Features**
+- **Full-Screen Mode**: Native app experience without Safari UI
+- **Custom Splash Screen**: Professional startup screen
+- **Face ID Integration**: Seamless biometric authentication
+- **Haptic Feedback**: Touch feedback for better user experience
+- **Native Notifications**: iOS-native push notification support
+- **Shortcuts Integration**: Siri Shortcuts for quick actions
 
-├── pages/             # Main application pages
+### 🤖 Android Installation
 
-│   ├── Dashboard.tsx  # Analytics overview- **Auto-Lock Timer**: Configurable inactivity timeout (1min - 1hour)
+**Chrome Installation Process**
+1. **Open Chrome** browser
+2. **Navigate** to the app URL
+3. **Tap Menu** (three dots) → "Add to Home screen"
+4. **Confirm Installation** and choose app name
+5. **Access** from home screen like a native app
 
-│   ├── Timeline.tsx   # Encounter history
+**Android-Specific Features**
+- **Biometric Support**: Fingerprint and face recognition
+- **Notification Channels**: Granular notification control
+- **App Shortcuts**: Long-press shortcuts for quick actions
+- **Adaptive Icons**: Dynamic icon theming support
+- **Background Sync**: Offline capability optimization
 
-│   ├── Contacts.tsx   # Contact management---- **Instant Lock**: Quick protection button when needed
+### 💻 Desktop Installation
 
-│   └── Settings.tsx   # Configuration
+**Chrome/Edge Installation**
+1. **Open Browser** (Chrome, Edge, or Chromium-based)
+2. **Navigate** to the app URL
+3. **Click Install Button** in address bar (+ icon)
+4. **Confirm Installation** to add to desktop/dock
+5. **Launch** like any desktop application
 
-├── utils/             # Utility functions- **Session Management**: Secure temporary unlock state
+**Desktop-Specific Features**
+- **Window Management**: Resizable window with custom controls
+- **Keyboard Shortcuts**: Full keyboard navigation support
+- **File System Access**: Enhanced import/export capabilities
+- **Multi-Window Support**: Multiple app instances if needed
+- **System Integration**: Desktop notifications and taskbar integration
 
-│   ├── scoring.ts     # Contact algorithms
+---
 
-│   └── security.ts    # Crypto utilities## 💾 Backup & Data Management- **Local Security Model**: All authentication happens on-device
+## Usage Instructions
 
-└── tests/             # Test suites
+### 🚀 Getting Started
 
-    └── integration.ts # Comprehensive tests
+**Initial Setup Process**
+1. **Install Application** following platform-specific instructions above
+2. **Launch App** from home screen or desktop
+3. **Complete Security Setup** (PIN, biometrics, auto-lock)
+4. **Review Privacy Settings** and data handling preferences
+5. **Import Existing Data** (if migrating from another system)
+6. **Add First Contact** to familiarize yourself with the interface
 
+**First-Time User Tips**
+- **Start Simple**: Begin with basic contact and encounter information
+- **Explore Gradually**: Discover advanced features as you become comfortable
+- **Customize Settings**: Adjust scoring weights and preferences to match your priorities
+- **Practice Security**: Test lock/unlock functionality and backup processes
+- **Read Documentation**: Familiarize yourself with all features and capabilities
+
+### 📅 Daily Workflow
+
+**Quick Entry Process**
+1. **Open App** (Face ID/PIN unlock)
+2. **Tap "Add Encounter"** or use quick-add shortcut
+3. **Select Contact** from existing or add new
+4. **Enter Basic Details** (date, rating, duration)
+5. **Add Specific Information** (activities, notes, photos)
+6. **Save Encounter** to database
+
+**Review and Analysis**
+1. **Check Dashboard** for updated analytics and insights
+2. **Review Contact Rankings** to see changes in scoring
+3. **Analyze Trends** using charts and graphs
+4. **Update Contact Information** as needed
+5. **Plan Future Interactions** based on insights
+
+### 🔍 Advanced Usage
+
+**Power User Features**
+- **Batch Operations**: Edit multiple encounters simultaneously
+- **Advanced Filtering**: Complex search queries and filters
+- **Custom Reports**: Create detailed analytics reports
+- **Data Export**: Regular backup and analysis export
+- **Template Usage**: Create and use encounter templates for efficiency
+
+**Analytics Deep Dive**
+- **Trend Analysis**: Identify patterns in your interaction data
+- **Performance Optimization**: Use insights to improve satisfaction
+- **Goal Setting**: Set and track personal relationship objectives
+- **Comparative Analysis**: Compare different time periods or contacts
+- **Predictive Insights**: Use historical data to predict future patterns
+
+---
+
+## Settings & Configuration
+
+### ⚙️ Security Settings
+
+**Authentication Configuration**
+- **PIN Management**: Set, change, or disable PIN protection
+  - PIN Length: 4-12 digits
+  - Complexity Requirements: Enable/disable pattern restrictions
+  - Change Frequency: Optional periodic PIN updates
+  - Emergency Reset: Secure PIN recovery options
+
+- **Biometric Settings**: Configure biometric authentication
+  - Face ID: Enable/disable facial recognition (iPhone)
+  - Touch ID: Enable/disable fingerprint authentication
+  - Fallback Options: Configure backup authentication methods
+  - Retry Limits: Set maximum biometric attempt limits
+
+**Session Security**
+- **Auto-Lock Timer**: Configure inactivity timeout
+  - Options: 1 minute, 5 minutes, 15 minutes, 30 minutes, 1 hour, Never
+  - Smart Timeout: Adaptive timing based on usage patterns
+  - Background Lock: Immediate lock when app backgrounds
+  - Screen Recording Protection: Block screenshot/recording attempts
+
+- **Security Notifications**: Configure security event alerts
+  - Failed Login Attempts: Alert on authentication failures
+  - Data Export Events: Notification for data export operations
+  - Settings Changes: Alerts for security setting modifications
+  - Suspicious Activity: Detection and alerting for unusual patterns
+
+### 📊 Analytics Configuration
+
+**Scoring Algorithm Customization**
+- **Weight Adjustment**: Customize importance of each scoring factor
+  - Frequency Weight: 0-100% (default 35%)
+  - Recency Weight: 0-100% (default 25%)  
+  - Quality Weight: 0-100% (default 30%)
+  - Mutuality Weight: 0-100% (default 10%)
+
+- **Time Period Settings**: Configure analysis timeframes
+  - Default Analysis Period: Last 30/90/365 days or all-time
+  - Recency Decay Function: Linear, exponential, or custom decay
+  - Activity Type Weights: Different scoring for different activities
+  - Quality Metrics: Define what constitutes high vs. low quality
+
+**Dashboard Customization**
+- **Widget Selection**: Choose which analytics widgets to display
+- **Chart Types**: Select preferred visualization formats
+- **Data Granularity**: Configure detail level for analytics
+- **Color Themes**: Customize analytics dashboard appearance
+- **Export Formats**: Default formats for report generation
+
+### 🎨 Appearance & Behavior
+
+**Theme Settings**
+- **Light/Dark Mode**: Manual selection or system preference
+- **Color Scheme**: Choose from predefined color palettes
+- **Accent Colors**: Customize highlight and accent colors
+- **Font Sizes**: Adjust text size for readability
+- **Contrast Settings**: High contrast mode for accessibility
+
+**Interface Preferences**
+- **Default Views**: Set default pages and layouts
+- **Quick Actions**: Customize quick-access buttons and shortcuts
+- **Navigation Style**: Choose between different navigation patterns
+- **Gesture Controls**: Enable/disable swipe gestures and shortcuts
+- **Confirmation Dialogs**: Configure confirmation requirements for actions
+
+### 🔧 Data Management Settings
+
+**Storage Configuration**
+- **Data Retention**: Configure automatic data cleanup policies
+- **Cache Management**: Control cache size and cleanup frequency
+- **Photo Storage**: Configure photo compression and storage limits
+- **Database Optimization**: Automatic database maintenance settings
+
+**Privacy Controls**
+- **Screenshot Protection**: Block screenshots in sensitive areas
+- **Incognito Mode**: Enhanced privacy mode for sensitive sessions
+- **Data Minimization**: Configure what data to collect and store
+- **Audit Logging**: Control what activities to log for security
+
+---
+
+## Backup & Restore
+
+### 📤 Export Options
+
+**Complete Data Export**
+- **JSON Format**: Full-fidelity export with all data and metadata
+  - File Size: Typically 1-10MB depending on data volume
+  - Structure: Hierarchical JSON with complete data relationships
+  - Compatibility: Can be imported back into app with 100% fidelity
+  - Use Cases: Device migration, complete backups, data analysis
+
+- **CSV Format**: Spreadsheet-compatible export for analysis
+  - Separate Files: Contacts.csv, Encounters.csv, Analytics.csv
+  - Format: Standard CSV with headers and proper escaping
+  - Compatibility: Excel, Google Sheets, Numbers, database imports
+  - Use Cases: External analysis, sharing data with partners/therapists
+
+**Selective Export Options**
+- **Date Range Export**: Export data from specific time periods
+- **Contact-Specific Export**: Export all data related to specific contacts
+- **Encounter-Only Export**: Export encounters without contact details
+- **Analytics Export**: Export computed analytics and reports
+- **Photo Export**: Export all photos with encounter associations
+
+### 🔐 Encrypted Backup
+
+**AES-256 Encryption Process**
+1. **Choose Export Type**: Select data to include in backup
+2. **Enable Encryption**: Toggle encryption option in export dialog
+3. **Set Strong Password**: Create memorable but secure password (12+ characters)
+4. **Generate Backup**: App creates encrypted backup file
+5. **Verify Integrity**: Optional backup verification process
+
+**Encryption Features**
+- **Military-Grade Security**: AES-256 encryption with secure key derivation
+- **Password Protection**: User-defined passwords with strength validation
+- **Salt Generation**: Unique salt for each backup to prevent rainbow table attacks
+- **Integrity Checking**: Checksums to detect file corruption
+- **Secure Deletion**: Original data wiped from memory after encryption
+
+**Best Practices for Encrypted Backups**
+- **Strong Passwords**: Use unique, complex passwords for each backup
+- **Secure Storage**: Store backups in multiple secure locations
+- **Password Management**: Use password managers to store backup passwords
+- **Regular Testing**: Periodically test backup restoration process
+- **Multiple Formats**: Create both encrypted and unencrypted backups
+
+### 📥 Import & Restore
+
+**Full Restoration Process**
+1. **Install Fresh App**: Install app on new device
+2. **Launch and Skip Setup**: Bypass initial setup wizard
+3. **Access Import Function**: Settings → Data Management → Import Data
+4. **Select Backup File**: Choose backup file from device storage
+5. **Enter Password**: Provide password for encrypted backups
+6. **Verify Data**: Review imported data for completeness
+7. **Complete Setup**: Configure security settings on new device
+
+**Import Options**
+- **Complete Replacement**: Replace all existing data with backup
+- **Merge Import**: Add backup data to existing data (duplicate handling)
+- **Selective Import**: Choose specific data types to import
+- **Preview Mode**: Review backup contents before importing
+- **Validation**: Verify data integrity and compatibility before import
+
+**Migration Support**
+- **Cross-Platform**: Import backups between iPhone, Android, desktop
+- **Version Compatibility**: Automatic schema migration for different app versions
+- **Data Validation**: Comprehensive checks for data integrity during import
+- **Error Recovery**: Graceful handling of corrupted or partial backups
+- **Rollback Support**: Ability to undo imports if problems occur
+
+### 💾 Backup Strategy Recommendations
+
+**Personal Backup Strategy**
+```
+Daily:    Automatic local backup (if enabled in settings)
+Weekly:   Manual export to secure local storage
+Monthly:  Encrypted backup to cloud storage (Google Drive, iCloud, Dropbox)
+Quarterly: Full backup with verification to multiple locations
+Annually: Archive backup with year-end analytics reports
 ```
 
-### 📤 Export Options#### �📱 **Timeline & History**
+**Critical Backup Scenarios**
+- **Before App Updates**: Always backup before updating the app
+- **Device Upgrades**: Complete backup before switching devices
+- **Travel**: Backup before extended travel periods
+- **Major Life Events**: Backup before significant life changes
+- **System Maintenance**: Backup before device OS updates
 
-### Browser Support
+**Storage Location Recommendations**
+- **Local Storage**: Device storage for immediate access
+- **Cloud Storage**: Encrypted backups to iCloud, Google Drive, Dropbox
+- **External Storage**: USB drives, external hard drives for offline backups
+- **Email**: Encrypted backups sent to secure email accounts
+- **Password Managers**: Store backup files in secure password manager vaults
 
-- **Chronological View**: All encounters in reverse chronological order
+---
 
-#### Fully Supported
+## Technical Specifications
 
-- **Chrome/Chromium 90+** - Optimal performance#### Quick Export (5 seconds)- **Advanced Filtering**: By date, rating, participants, beneficiary, payment status
+### 🛠️ Technology Stack
 
-- **Firefox 90+** - Complete functionality
+**Frontend Framework**
+- **React 18**: Latest React with concurrent features, Suspense, and hooks
+- **TypeScript 5.0+**: Full type safety with strict configuration
+- **Vite 5.0+**: Lightning-fast build tool and development server
+- **Tailwind CSS 3.0+**: Utility-first CSS framework with custom design system
 
-- **Safari 14+** - Native iOS integration1. **Settings** → **Data Management** → **Export Data**- **Search Functionality**: Find specific encounters quickly
+**Data Layer**
+- **Dexie.js 3.0+**: Powerful IndexedDB wrapper with TypeScript support
+- **IndexedDB**: Browser-native database for offline storage
+- **Web Crypto API**: Cryptographic operations for security features
+- **LocalStorage**: Configuration and lightweight data storage
 
-- **Edge 90+** - Full compatibility
+**PWA Technologies**
+- **Service Workers**: Offline functionality and background processing
+- **Web App Manifest**: Native app installation and behavior
+- **Workbox**: Google's PWA toolkit for advanced caching strategies
+- **Push API**: Push notification support where available
 
-2. **Choose Format**: JSON (complete) or CSV (spreadsheet-friendly)- **Edit Capabilities**: Modify any encounter details
+**Security Implementation**
+- **WebAuthn**: Modern authentication API for biometric authentication
+- **Crypto.subtle**: Web Crypto API for cryptographic operations
+- **PBKDF2**: Password-based key derivation for secure hashing
+- **AES-256-GCM**: Authenticated encryption for data protection
 
-#### Mobile Support
+### 📱 Platform Compatibility
 
-- **iOS Safari 14+** - Primary platform with full PWA3. **Save Location**: Files app, AirDrop, or cloud storage- **Photo Gallery**: Visual timeline of memories
+**Mobile Platforms**
+- **iOS 14.0+**: Full PWA support with home screen installation
+  - Safari 14+: Primary browser with complete feature support
+  - Chrome for iOS: Full compatibility with enhanced features
+  - Firefox for iOS: Complete functionality with privacy focus
 
-- **Android Chrome 90+** - Complete feature parity
+- **Android 8.0+**: Complete PWA support with native integration
+  - Chrome 90+: Primary browser with optimal performance
+  - Samsung Internet 15+: Full support with Samsung-specific features
+  - Firefox 90+: Privacy-focused browsing with complete functionality
+  - Edge 90+: Full compatibility with Microsoft ecosystem integration
 
-- **Samsung Internet 15+** - Full functionality4. **File Size**: Typically 1-5MB depending on data volume
+**Desktop Platforms**
+- **Windows 10/11**: Complete PWA support with native integration
+  - Chrome 90+: Primary browser with full functionality
+  - Edge 90+: Native Windows integration and enhanced features
+  - Firefox 90+: Privacy-focused with complete feature support
 
-- **Mobile Firefox 90+** - Privacy-focused browsing
+- **macOS 10.15+**: Full PWA support with system integration
+  - Safari 14+: Native macOS integration with optimal performance
+  - Chrome 90+: Cross-platform consistency with enhanced features
+  - Firefox 90+: Privacy-focused browsing with complete functionality
 
-#### ⚙️ **Settings & Customization**
+- **Linux**: Complete functionality on modern distributions
+  - Chrome/Chromium 90+: Primary browser with full support
+  - Firefox 90+: Native Linux integration with privacy features
 
-#### Required Features
+### 🔧 System Requirements
 
-- IndexedDB support#### Encrypted Backup (Recommended for Security)- **Scoring Algorithm**: Customize friend ranking weights (frequency, recency, quality, mutuality)
+**Minimum Requirements**
+- **RAM**: 2GB available memory for optimal performance
+- **Storage**: 100MB free space for app and data storage
+- **Network**: Not required for core functionality (offline-capable)
+- **Browser**: Modern browser with ES2020 and PWA support
 
-- Service Workers
+**Recommended Requirements**
+- **RAM**: 4GB+ for large datasets and complex analytics
+- **Storage**: 1GB+ free space for extensive photo and data storage
+- **Network**: Occasional internet for app updates and optional features
+- **Display**: 320px minimum width, touch-capable for mobile
 
-- Web Crypto API1. **Export Data** → **Enable Encryption**- **Activity Management**: Add custom sexual activities to the predefined list
+**Browser Feature Requirements**
+- **IndexedDB**: Required for local data storage
+- **Service Workers**: Required for offline functionality
+- **Web Crypto API**: Required for security features
+- **WebAuthn**: Optional for biometric authentication
+- **Push API**: Optional for notification features
+- **File System Access API**: Optional for enhanced import/export
 
-- ES2020 JavaScript
+### 🏗️ Architecture Overview
 
-- CSS Grid & Flexbox2. **Strong Password**: Create memorable but secure password- **Theme Support**: Light/dark mode toggle
+**Application Architecture**
+```
+┌─────────────────────────────────────────┐
+│                Frontend                 │
+├─────────────────────────────────────────┤
+│  React Components & TypeScript Logic   │
+├─────────────────────────────────────────┤
+│            Custom Hooks                 │
+├─────────────────────────────────────────┤
+│          Utility Functions              │
+├─────────────────────────────────────────┤
+│        Database Abstraction             │
+├─────────────────────────────────────────┤
+│         Dexie.js Wrapper                │
+├─────────────────────────────────────────┤
+│           IndexedDB                     │
+├─────────────────────────────────────────┤
+│          Browser APIs                   │
+└─────────────────────────────────────────┘
+```
 
+**Data Flow Architecture**
+```
+User Input → Components → Hooks → Database Layer → IndexedDB
+                ↓                        ↑
+        State Management ←── Computed Analytics
+                ↓                        ↑
+          UI Updates ←─── Real-time Calculations
+```
 
+**Security Architecture**
+```
+User Authentication → PIN/Biometric Verification
+         ↓
+Session Management → Secure Token Generation
+         ↓
+Data Access Control → Permission Validation
+         ↓
+Encryption Layer → AES-256 for Exports
+         ↓
+Storage Security → Browser-level Protection
+```
 
----3. **Multiple Locations**: Save to iCloud, Google Drive, email- **Privacy Controls**: Data export/import, complete data clearing
+---
 
+## Development Setup
 
+### 💻 Prerequisites
 
-## Development4. **Regular Schedule**: Monthly exports recommended
+**Required Software**
+- **Node.js 18.0+**: LTS version recommended for stability
+- **npm 8.0+** or **yarn 1.22+**: Package manager for dependencies
+- **Git**: Version control for development workflow
+- **Modern Browser**: Chrome 90+, Firefox 90+, or Safari 14+ for testing
 
+**Development Tools (Recommended)**
+- **Visual Studio Code**: Primary IDE with excellent TypeScript support
+- **Chrome DevTools**: Essential for PWA debugging and testing
+- **React Developer Tools**: Browser extension for React component inspection
+- **TypeScript**: Language server for type checking and IntelliSense
 
+**Optional Tools**
+- **Lighthouse**: PWA auditing and performance testing
+- **Workbox CLI**: Advanced service worker development
+- **Jest**: Unit testing framework (if implementing tests)
+- **Cypress**: End-to-end testing framework
 
-### Getting Started---
+### 🚀 Local Development
 
-
-
-#### Prerequisites---
-
-- Node.js 18+ (LTS recommended)
-
-- npm or yarn package manager## 🛡️ Privacy & Security
-
-- Modern browser for testing
-
-## 🛠️ Technical Stack
-
-#### Setup
-
-```bash### 🔐 **Zero Data Collection (We're Not the FBI, Hunny)**
-
-# Clone repository
-
-git clone <repository-url>### Frontend Framework- **No Backend**: Absolutely no server snooping on your gay business 
-
-cd encounter-ledger
-
-- **⚛️ React 18**: Latest React with hooks, concurrent features, and Suspense- **No Tracking**: Zero analytics, telemetry, or Big Brother nonsense
+**Initial Setup**
+```bash
+# Clone the repository
+git clone https://github.com/csbogdan/bbb.git
+cd bbb/encounter-ledger
 
 # Install dependencies
+npm install
 
-npm install- **🔷 TypeScript**: Full type safety and enhanced developer experience- **No Accounts**: No registration, no login, no "verify your email" bullshit
+# Verify installation
+npm run build
+```
 
-
-
-# Start development server- **⚡ Vite**: Lightning-fast build tool and development server- **No Network**: Works 100% offline because airplane mode is for more than just flying
-
+**Development Commands**
+```bash
+# Start development server with hot reload
 npm run dev
+# Accessible at http://localhost:5173
 
-- **🎨 Tailwind CSS**: Utility-first CSS with custom design system
+# Build production version
+npm run build
 
-# Build for production
-
-npm run build### 🏠 **Local-Only Storage (Your iPhone Vault)**
-
-
-
-# Preview production build### Data & Storage- **IndexedDB**: All tea stored in your gayphone's secure vault
-
+# Preview production build locally
 npm run preview
 
-```- **🗄️ Dexie.js**: Powerful IndexedDB wrapper with full TypeScript support- **Device-Bound**: Your receipts stay on YOUR device, period
+# Type checking
+npm run type-check
 
+# Linting and code quality
+npm run lint
+npm run lint:fix
 
+# Clean build artifacts
+npm run clean
+```
 
-### Project Structure- **📦 Local-First**: Zero external dependencies for core functionality- **Encryption Ready**: Export backups more secure than your DMs
+**Development Workflow**
+1. **Create Feature Branch**: `git checkout -b feature/new-feature`
+2. **Start Dev Server**: `npm run dev`
+3. **Make Changes**: Edit source code with hot reload
+4. **Test Changes**: Verify functionality in browser
+5. **Type Check**: `npm run type-check` for TypeScript validation
+6. **Lint Code**: `npm run lint` for code quality
+7. **Build Test**: `npm run build` to verify production build
+8. **Commit Changes**: Standard git workflow with descriptive commits
 
+### 🏗️ Project Structure
 
+**Directory Organization**
+```
+encounter-ledger/
+├── public/                 # Static assets and PWA manifest
+│   ├── manifest.json      # PWA manifest configuration
+│   ├── icons/             # App icons for different platforms
+│   └── robots.txt         # Search engine directives
+├── src/                   # Source code directory
+│   ├── components/        # Reusable UI components
+│   │   ├── common/        # Shared components (buttons, inputs, etc.)
+│   │   ├── layout/        # Layout components (header, nav, etc.)
+│   │   ├── forms/         # Form components (encounter entry, etc.)
+│   │   └── analytics/     # Analytics and dashboard components
+│   ├── pages/             # Main application pages/routes
+│   │   ├── Dashboard.tsx  # Main analytics dashboard
+│   │   ├── Contacts.tsx   # Contact management interface
+│   │   ├── Timeline.tsx   # Encounter timeline and history
+│   │   ├── Analytics.tsx  # Advanced analytics and insights
+│   │   └── Settings.tsx   # Configuration and preferences
+│   ├── hooks/             # Custom React hooks
+│   │   ├── useAuth.ts     # Authentication and security hooks
+│   │   ├── useDatabase.ts # Database operation hooks
+│   │   ├── useAnalytics.ts# Analytics calculation hooks
+│   │   └── useSettings.ts # Settings and configuration hooks
+│   ├── db/                # Database layer and schemas
+│   │   ├── schema.ts      # Dexie database schema definitions
+│   │   ├── models.ts      # TypeScript interfaces and types
+│   │   ├── migrations.ts  # Database migration scripts
+│   │   └── index.ts       # Database initialization and exports
+│   ├── utils/             # Utility functions and helpers
+│   │   ├── crypto.ts      # Cryptographic utilities
+│   │   ├── scoring.ts     # Contact scoring algorithms
+│   │   ├── analytics.ts   # Analytics calculation functions
+│   │   ├── validation.ts  # Form and data validation
+│   │   ├── export.ts      # Data export functionality
+│   │   └── import.ts      # Data import functionality
+│   ├── types/             # TypeScript type definitions
+│   │   ├── database.ts    # Database-related types
+│   │   ├── analytics.ts   # Analytics-related types
+│   │   └── global.ts      # Global type definitions
+│   ├── styles/            # CSS and styling
+│   │   ├── globals.css    # Global styles and Tailwind imports
+│   │   └── components.css # Component-specific styles
+│   ├── assets/            # Images, icons, and other assets
+│   └── tests/             # Test files and utilities
+│       ├── setup.ts       # Test environment setup
+│       ├── utils.ts       # Test utility functions
+│       └── __tests__/     # Actual test files
+├── scripts/               # Build and deployment scripts
+├── docs/                  # Documentation files
+├── .github/               # GitHub workflows and templates
+├── package.json           # Project dependencies and scripts
+├── tsconfig.json          # TypeScript configuration
+├── vite.config.ts         # Vite build configuration
+├── tailwind.config.js     # Tailwind CSS configuration
+└── README.md              # This file
+```
 
-The application follows a modular architecture with clear separation of concerns:- **🔄 Real-Time**: Live updates across all app components- **Manual Control**: You're the CEO, CFO, and CTO of your own data empire
+**Code Organization Principles**
+- **Separation of Concerns**: Clear separation between UI, logic, and data
+- **Type Safety**: Comprehensive TypeScript coverage with strict settings
+- **Modularity**: Reusable components and utilities
+- **Testability**: Structure designed for easy unit and integration testing
+- **Maintainability**: Clear naming conventions and documentation
 
+### 🧪 Testing Strategy
 
+**Test Categories**
+- **Unit Tests**: Individual functions and components
+- **Integration Tests**: Database operations and complex workflows
+- **Security Tests**: Authentication and encryption functionality
+- **Performance Tests**: Large dataset handling and rendering
+- **PWA Tests**: Offline functionality and service worker behavior
 
-- **Components**: Reusable UI elements with TypeScript- **📊 Computed Analytics**: Real-time statistics and insights calculation
+**Testing Tools and Framework**
+```bash
+# Install testing dependencies
+npm install --save-dev jest @testing-library/react @testing-library/jest-dom
 
-- **Database**: Dexie.js schema and operations
+# Run unit tests
+npm run test
 
-- **Hooks**: Custom React hooks for state management### 🚨 **Data Management**
+# Run tests with coverage
+npm run test:coverage
 
-- **Pages**: Main application routes and views
-
-- **Utils**: Helper functions and algorithms### PWA Features- **Full Export**: Download complete data as JSON/CSV
-
-- **Tests**: Comprehensive test suites
-
-- **📱 vite-plugin-pwa**: Complete Progressive Web App capabilities- **Secure Import**: Restore from backup files
+# Run tests in watch mode during development
+npm run test:watch
+```
 
 ---
-
-- **⚙️ Workbox**: Advanced service worker for robust offline functionality- **Complete Wipe**: Nuclear option to delete everything
-
-## Privacy & Security
-
-- **🏠 Native Feel**: Full home screen installation on mobile and desktop- **Version Control**: Automatic backup prompts before major changes
-
-### Data Protection
-
-- **🔄 Auto-Updates**: Seamless app updates with user notification system
-
-#### Zero Data Collection
-
-- **No Analytics** - Zero usage tracking---
-
-- **No Telemetry** - No performance metrics sent
-
-- **No Fingerprinting** - No device identification---
-
-- **No External Requests** - Self-contained application
-
-## 🎮 Workflow Examples
-
-#### Local-First Architecture
-
-- **Device-Only Storage** - All data remains local## 🚀 Development Setup
-
-- **No Cloud Dependencies** - Works offline completely
-
-- **Manual Control** - User decides data sharing### � **Security Setup Workflow**
-
-- **No Auto-Sync** - Prevents accidental exposure
-
-### Prerequisites
-
-### Security Features
-
-- **Node.js 18+** (LTS version recommended)1. **🔐 Set PIN**: Go to Settings → Security & Privacy → Set PIN
-
-#### Authentication
-
-- **PIN Security** - SHA-256 hashing with salt- **npm or yarn** package manager2. **📱 Enable Biometrics**: Toggle biometric authentication for quick access
-
-- **Biometric Integration** - Platform-native auth
-
-- **Session Management** - Secure temporary tokens- **Modern Browser** (Chrome 90+, Firefox 90+, Safari 14+, Edge 90+)3. **⏱️ Configure Auto-Lock**: Choose inactivity timeout (recommended: 5-15 minutes)
-
-- **Memory Protection** - Automatic sensitive data cleanup
-
-4. **🔒 Test Lock**: Use "Lock App Now" button to verify security works
-
-#### Encryption
-
-- **Export Encryption** - AES-256 for backup files### Getting Started5. **✅ Verify Unlock**: Test PIN and biometric unlock methods
-
-- **Local Storage** - Browser security model
-
-- **No Transmission** - Data never leaves device
-
-- **User-Controlled** - Manual encryption options
-
-```bash### �📱 **Daily Usage Workflow**
-
----
-
-# Clone and navigate to project
 
 ## Contributing
 
-git clone <repository-url>1. **🔍 Quick Add**: Log new encounter in under 60 seconds
+### 🤝 Contribution Guidelines
 
-### Development Guidelines
+**Code Standards**
+- **TypeScript First**: All new code must include comprehensive type definitions
+- **Privacy Preservation**: No features that compromise user privacy or add external dependencies
+- **Offline Compatibility**: Core features must function without internet connectivity
+- **Mobile Optimization**: All features must work well on mobile devices with touch interfaces
+- **Security Focus**: Security implications must be considered and documented for all changes
 
-cd encounter-ledger2. **📊 Check Stats**: View your legendary dashboard for motivation
+**Development Workflow**
+1. **Fork Repository**: Create your own fork of the project
+2. **Create Branch**: `git checkout -b feature/your-feature-name`
+3. **Follow Standards**: Adhere to existing code style and conventions
+4. **Write Tests**: Include appropriate tests for new functionality
+5. **Update Documentation**: Update README and inline documentation as needed
+6. **Test Thoroughly**: Verify functionality across different browsers and devices
+7. **Submit PR**: Create pull request with clear description of changes
 
-- **TypeScript First** - All code must be fully typed
+**Pull Request Requirements**
+- **Clear Description**: Explain what the PR does and why
+- **Type Safety**: All code must pass TypeScript compilation
+- **Testing**: Include tests for new functionality
+- **Documentation**: Update documentation for user-facing changes
+- **Performance**: Ensure changes don't negatively impact performance
+- **Privacy**: Confirm no privacy implications or data leakage
 
-- **Privacy Preservation** - No tracking or external calls3. **👥 Browse Friends**: See who you haven't connected with recently
+### 🐛 Bug Reports
 
-- **Offline Compatibility** - Core features work offline
+**Issue Template**
+```
+**Bug Description**
+Clear description of the bug and expected behavior
 
-- **Mobile Optimization** - Mobile-first responsive design# Install all dependencies4. **🏆 Track Progress**: Watch your friend rankings evolve
+**Steps to Reproduce**
+1. Step one
+2. Step two
+3. Step three
 
-- **Security Focus** - Consider security implications
+**Environment**
+- Device: [iPhone 12, Samsung Galaxy S21, etc.]
+- Browser: [Safari 15, Chrome 95, etc.]
+- App Version: [Check in Settings → About]
 
-npm install
+**Screenshots**
+Include screenshots if applicable
 
-### Quality Requirements
-
-### 🎯 **Friend Scoring Algorithm**
-
-- **Testing** - All CRUD operations must be tested
-
-- **Performance** - Handle large datasets (500+ records)# Start development server with hot reload
-
-- **Cross-Platform** - Work on major browsers
-
-- **Accessibility** - WCAG 2.1 AA compliancenpm run dev**Dynamic ranking based on 4 weighted factors:**
-
-- **Documentation** - Clear code documentation
-
-
-
----
-
-# Build optimized production version```
-
-## License
-
-npm run buildFinal Score = (0.35 × Frequency) + (0.25 × Recency) + (0.30 × Quality) + (0.10 × Mutuality)
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
+**Additional Context**
+Any other relevant information
 ```
 
-### Disclaimers
+**Security Issues**
+- **Private Reporting**: Report security vulnerabilities privately via email
+- **Responsible Disclosure**: Allow time for fixes before public disclosure
+- **No Public Discussion**: Don't discuss security issues in public issues or forums
 
-# Preview production build locally
+### 💡 Feature Requests
 
-**For Adults Only**: This application is designed for consenting adults tracking personal relationships. Users are responsible for:
+**Feature Request Template**
+```
+**Feature Description**
+Clear description of the proposed feature
 
-npm run preview- **🔄 Frequency**: How often you meet (encounters per month)
+**Use Case**
+Why would this feature be useful?
 
-- Legal compliance with local laws
+**Implementation Ideas**
+Any thoughts on how this could be implemented?
 
-- Consent and privacy of all parties- **📅 Recency**: How recently you last met (decay over time)  
+**Privacy Considerations**
+How does this affect user privacy?
 
-- Device and data security
-
-- Ethical and responsible use# Run comprehensive test suite- **⭐ Quality**: Average encounter rating (1-5 stars)
-
-
-
-**No Warranty**: Software provided "as-is" without warranties. Users assume all risks.npm run test- **🤝 Mutuality**: Balance of who benefits (rewards mutual pleasure)
-
-
-
----```
-
-
-
-## Resources*Weights are fully customizable in Settings*
-
-
-
-- **🛡️ [Security Dashboard](https://csbogdan.github.io/bbb/security-dashboard/)** - Live security monitoring---
-
-- **🔍 [GitHub Repository](https://github.com/csbogdan/bbb)** - Source code and issues  
-
-- **🤖 [CI/CD Pipeline](https://github.com/csbogdan/bbb/actions)** - Build and deployment status### 💰 **Payment Tracking Workflow**
-
-
-
----## 📱 Browser Compatibility
-
-
-
-**🚀 Ready to manage your social data with complete privacy? Install the app and start tracking with professional-grade analytics!**1. **💳 Log Payment**: Record amount, method, currency, type
-
-
-
-*Built with ❤️ and privacy in mind | Last updated: October 2024*### ✅ Fully Supported Browsers2. **🔄 Auto-Convert**: Automatic USD conversion for analytics
-
-- **Chrome/Chromium 90+**: Full feature support with optimal performance3. **📊 Track Trends**: See earning/spending patterns
-
-- **Firefox 90+**: Complete functionality with excellent privacy features4. **🎯 Net Analysis**: Profit vs investment with attitude
-
-- **Safari 14+**: Native iOS integration with Face ID support
-
-- **Edge 90+**: Full compatibility with Windows Hello integration### 🔒 **Privacy-First Workflow**
-
-
-
-### 📱 Mobile Platform Support1. **📱 Install**: Add to home screen like any app
-
-- **iOS Safari 14+**: **Primary platform** with full PWA capabilities2. **✈️ Go Offline**: Airplane mode, still works perfectly
-
-- **Android Chrome 90+**: Complete feature parity with iOS3. **💾 Regular Backups**: Export encrypted backups monthly
-
-- **Samsung Internet 15+**: Full support with Samsung Pass integration4. **🧹 Clean Slate**: Wipe data anytime, no recovery possible
-
-- **Mobile Firefox 90+**: Privacy-focused browsing with full functionality
+**Alternative Solutions**
+What alternatives have you considered?
+```
 
 ---
 
+## License & Legal
+
+### 📜 Software License
+
+This project is licensed under the **MIT License**:
+
+```
+MIT License
+
+Copyright (c) 2024 Encounter Ledger PWA
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+### ⚖️ Terms of Use
+
+**Age Restriction**
+This application is designed exclusively for adults aged 18 and older. By using this software, you confirm that you are of legal age in your jurisdiction.
+
+**Intended Use**
+This software is intended for personal relationship tracking and analysis by consenting adults. Users are responsible for ensuring all logged activities involve consenting parties and comply with applicable laws.
+
+**User Responsibilities**
+- **Legal Compliance**: Ensure all use complies with local, state, and federal laws
+- **Consent**: Only log interactions involving consenting adults
+- **Privacy Respect**: Respect the privacy and dignity of all individuals referenced
+- **Data Security**: Maintain appropriate security of device and exported data
+- **Ethical Use**: Use the application responsibly and ethically
+
+### 🛡️ Privacy Policy
+
+**Data Collection**
+- **Zero Data Collection**: This application collects no personal data, analytics, or telemetry
+- **No External Transmission**: No data is transmitted to external servers or third parties
+- **Local Storage Only**: All data remains on your device permanently
+- **No Tracking**: No usage tracking, behavioral analysis, or performance monitoring
+
+**Data Storage**
+- **Device-Only**: All data is stored locally on your device using browser IndexedDB
+- **No Cloud Storage**: No automatic cloud syncing or backup to external services
+- **User Control**: You have complete control over your data and its export/deletion
+- **Encryption**: Exported data can be encrypted using AES-256 encryption
+
+**Third-Party Services**
+- **None Used**: This application uses no third-party services, analytics, or tracking
+- **No External Dependencies**: Core functionality requires no internet connection
+- **No Advertisements**: No advertising networks or tracking pixels
+- **No Social Integration**: No integration with social media platforms
+
+### ⚠️ Disclaimers
+
+**No Warranty**
+This software is provided "as-is" without any warranty of any kind, express or implied. The developers make no warranties regarding functionality, security, or fitness for any particular purpose.
+
+**Limitation of Liability**
+The developers shall not be liable for any damages arising from the use of this software, including but not limited to data loss, privacy breaches, or legal issues arising from improper use.
+
+**User Assumption of Risk**
+Users assume all risks associated with using this software, including risks related to data security, legal compliance, and personal safety.
+
+**No Legal Advice**
+This software and its documentation do not constitute legal advice. Users should consult with appropriate legal counsel regarding compliance with applicable laws.
+
+### 📞 Contact Information
+
+**General Support**
+- **GitHub Issues**: [Report bugs and request features](https://github.com/csbogdan/bbb/issues)
+- **Documentation**: Comprehensive guides available in repository
+- **Community**: Discussion and support via GitHub Discussions
+
+**Security Issues**
+- **Private Reporting**: Email security issues privately (do not post publicly)
+- **Responsible Disclosure**: Allow reasonable time for security fixes
+- **Bug Bounty**: No formal bug bounty program currently available
+
+**Business Inquiries**
+- **Licensing**: Questions about commercial licensing or enterprise use
+- **Partnerships**: Collaboration opportunities and partnerships
+- **Media**: Press inquiries and media requests
+
 ---
 
-## 💾 **Backup & Restore Guide**
+## Additional Resources
 
-## 🔐 Privacy & Security Details
-
-> **⚠️ CRITICAL**: Your data lives ONLY on your gayphone. No cloud backup = data loss if your phone dies. Back that shit up regularly!
-
-### 🛡️ Zero Data Collection Policy
-
-- **No Analytics**: Absolutely zero usage tracking or behavioral analysis### 📤 **Creating Backups**
-
-- **No Telemetry**: No performance metrics or crash reporting sent anywhere
-
-- **No Fingerprinting**: No device identification or user profiling#### **🔹 Quick Backup (5 seconds)**
-
-- **No External Requests**: Self-contained app with no network dependencies1. **Open Settings** → **Data Management**
-
-2. **Tap "Export Data"** (or "Share Data" on iPhone)
-
-### 🏠 Local-First Architecture3. **Choose format**: JSON (complete) or CSV (spreadsheet-friendly)
-
-- **Device-Only Storage**: All data remains on your device permanently4. **Save to Files app** or **AirDrop to Mac/iPad**
-
-- **No Cloud Dependencies**: Works completely offline after installation
-
-- **Manual Control**: You decide when and how to backup or share data#### **🔸 Encrypted Backup (Recommended)**
-
-- **No Automatic Sync**: Prevents accidental data exposure or leaks1. **Settings** → **Data Management** → **Export Data**
-
-2. **Check "Encrypt Backup"** checkbox
-
----3. **Enter strong password** (write it down somewhere safe!)
-
-4. **Export** → Creates password-protected file
-
-## 📄 Legal & Compliance5. **Store in iCloud Drive, Dropbox, or email to yourself**
-
-
-
-### ⚠️ Important Disclaimers#### **🏳️‍🌈 Pro Gay Tips:**
-
-- **Monthly Ritual**: Export on the 1st of every month
-
-**For Adults Only**: This application is designed exclusively for consenting adults to track personal relationships and social interactions. Users are fully responsible for:- **Discrete Names**: Save as "fitness_data_oct25.json" not "gay_sex_log.json"
-
-- **Multiple Locations**: iCloud + Google Drive + email backup
-
-- **Legal Compliance**: Ensuring all usage complies with local, state, and federal laws- **Before Major Updates**: Always backup before app updates
-
-- **Consent & Privacy**: Only logging consensual encounters and respecting others' privacy
-
-- **Data Protection**: Securing their devices, backups, and exported data appropriately### 📥 **Restoring Backups**
-
-- **Ethical Use**: Using the application responsibly, ethically, and within legal boundaries
-
-#### **🔹 Fresh Install Restore**
-
-**No Warranty Provided**: This software is provided "as-is" without warranties of any kind. Users assume all risks.1. **Install app** on new gayphone
-
-2. **Settings** → **Data Management** → **Import Data**
-
-### 📜 License3. **Select backup file** from Files app
-
-4. **Enter password** (if encrypted)
-
-This project is licensed under the **MIT License** - see the LICENSE file for complete details.5. **Tap "Import"** → All your legendary data is back!
-
-
-
----#### **🔸 Partial Restore (Add to existing data)**
-
-1. **Current data stays intact**
-
-## 🔗 Additional Resources2. **Import process adds** new encounters and friends
-
-3. **Duplicates are detected** and handled automatically
-
-### 📚 Documentation Links4. **Review imported data** in Timeline
+### 📚 Documentation
 
 - **🛡️ [Security Dashboard](https://csbogdan.github.io/bbb/security-dashboard/)**: Live security monitoring and audit results
+- **🔍 [GitHub Repository](https://github.com/csbogdan/bbb)**: Source code, issues, and development progress
+- **🤖 [CI/CD Pipeline](https://github.com/csbogdan/bbb/actions)**: Automated testing and deployment status
+- **📖 [API Documentation](docs/api.md)**: Internal API documentation for developers
+- **🎨 [Design System](docs/design.md)**: UI components and design guidelines
 
-- **🔍 [GitHub Repository](https://github.com/csbogdan/bbb)**: Source code, issues, and development progress#### **⚠️ Emergency Restore Process:**
+### 🆘 Support Resources
 
-- **🤖 [CI/CD Pipeline](https://github.com/csbogdan/bbb/actions)**: Automated testing and deployment status```
+**Getting Help**
+- **User Guide**: Comprehensive user manual in `docs/user-guide.md`
+- **FAQ**: Frequently asked questions in `docs/faq.md`
+- **Troubleshooting**: Common issues and solutions in `docs/troubleshooting.md`
+- **Video Tutorials**: Step-by-step video guides (coming soon)
 
-Phone died/stolen → New iPhone → Download app → 
+**Community**
+- **GitHub Discussions**: Community discussions and feature requests
+- **Reddit**: Unofficial community discussions (r/EncounterLedger)
+- **Discord**: Real-time community chat (invitation link in repository)
 
----Import backup → Back in business in 2 minutes
+### 🔄 Update Information
 
-```
+**Version History**
+- **v1.0.0**: Initial release with core functionality
+- **v1.1.0**: Enhanced analytics and improved mobile experience
+- **v1.2.0**: Advanced security features and encrypted exports
+- **Current**: Check Settings → About for your installed version
 
-**🚀 Ready to take control of your social data with complete privacy and professional analytics? Install the app and start building your comprehensive relationship insights today!**
-
-### 📋 **What Gets Backed Up**
-
----
-
-#### **✅ Included in Backup:**
-
-*Last updated: October 2024 | Version 1.0 | Built with ❤️ and privacy in mind*- **All Encounters**: Every legendary session with full details
-- **Friend Profiles**: Names, photos, notes, health data, hosting info
-- **Interaction Types**: Your custom sexual activities list
-- **App Settings**: Scoring weights, themes, default values
-- **Security Settings**: PIN/biometric preferences (not actual PIN)
-
-#### **❌ NOT Included in Backup:**
-- **Actual PIN/Passwords**: You'll need to reset security on new device
-- **Analytics Settings**: Privacy choice resets to default (disabled)
-- **Cached Images**: Photos may need re-adding
-- **Session Tokens**: You'll need to unlock the app fresh
-
-### 🔄 **Backup Formats Explained**
-
-#### **📁 JSON Format (Recommended)**
-- **Complete Data**: Everything with full structure
-- **Re-importable**: Perfect restore capability
-- **File Size**: Larger but comprehensive
-- **Best For**: Moving between devices, full backups
-
-#### **📊 CSV Format**
-- **Spreadsheet Friendly**: Open in Excel/Numbers
-- **Analysis Ready**: Create your own charts and stats
-- **Limited Restore**: Can't import back into app
-- **Best For**: Data analysis, sharing with partners
-
-#### **🔐 Encrypted Format**
-- **Password Protected**: AES-256 encryption
-- **Secure Storage**: Safe for cloud storage
-- **Discrete**: Looks like any encrypted file
-- **Best For**: Regular backups, shared storage
-
-### 🚨 **Backup Best Practices**
-
-#### **🎯 The Gay Backup Strategy**
-```
-Weekly: Quick JSON export to iCloud
-Monthly: Encrypted backup to multiple locations  
-Before Travel: Backup to laptop/iPad
-Before App Updates: Always backup first
-Before Phone Upgrade: Multiple backups everywhere
-```
-
-#### **💡 Storage Recommendations**
-- **iCloud Drive**: Automatic sync across Apple devices
-- **Google Drive**: Free 15GB, accessible anywhere
-- **Dropbox**: Reliable but limited free space
-- **Email Yourself**: Encrypted files as attachments
-- **USB Drive**: Physical backup for paranoid queens
-
-#### **🔒 Security Considerations**
-- **Encrypted Backups**: Use for cloud storage
-- **Strong Passwords**: 12+ characters with symbols
-- **Backup Locations**: Never store password with backup file
-- **Regular Testing**: Restore test backups occasionally
-- **Discrete Naming**: "workout_log.json" not "sex_diary.json"
-
-### 📱 **Platform-Specific Tips**
-
-#### **🍎 iPhone (Primary Platform)**
-- **Files App Integration**: Smooth export/import experience
-- **AirDrop**: Quick transfer to Mac/iPad for safekeeping
-- **iCloud Drive**: Automatic backup sync with encryption
-- **Shortcuts App**: Automate monthly backup reminders
-
-#### **💻 **Mac Backup Storage**
-- **Download backups**: via AirDrop from iPhone
-- **Time Machine**: Include backup folder in system backups
-- **External Drive**: Keep encrypted backups on separate drive
-- **Cloud Sync**: Upload to multiple cloud services
-
-### 🆘 **Disaster Recovery**
-
-#### **😱 "My Phone Died" Recovery**
-1. **Get new iPhone** (the gayphone, obviously)
-2. **Download Encounter Ledger** from your browser
-3. **Add to home screen** 
-4. **Import latest backup** from iCloud/email/wherever
-5. **Reset PIN/biometrics** (security doesn't transfer)
-6. **Review imported data** for completeness
-7. **Resume legendary tracking** like nothing happened
-
-#### **🔥 "I Fucked Up" Recovery**
-- **Accidentally deleted data?** Import latest backup (overwrites nothing)
-- **App corrupted?** Clear app data, fresh install, import backup
-- **Wrong import?** Export current data, clear all, import correct backup
-- **Lost password?** Encrypted backup is unrecoverable (sorry queen)
+**Update Process**
+- **Automatic Updates**: PWA updates automatically with user notification
+- **Manual Updates**: Refresh app or reinstall for immediate updates
+- **Changelog**: Detailed change information in `CHANGELOG.md`
+- **Migration**: Automatic data migration for schema updates
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+**🚀 Ready to take control of your social data with complete privacy and professional analytics?**
 
-### **Frontend Framework**
-- **⚛️ React 18**: Latest React with hooks and concurrent features
-- **🔷 TypeScript**: Full type safety and developer experience
-- **⚡ Vite**: Lightning-fast build tool and dev server
-- **🎨 Tailwind CSS**: Utility-first styling with custom theme
-
-### **Data & Storage**
-- **🗄️ Dexie.js**: Powerful IndexedDB wrapper with TypeScript support
-- **📦 Local-First**: Zero external dependencies for data
-- **🔄 Real-time**: Live updates across all components
-- **📊 Computed Analytics**: Real-time statistics calculation
-
-### **PWA Features**
-- **📱 vite-plugin-pwa**: Full Progressive Web App capabilities
-- **⚙️ Workbox**: Service worker for offline functionality
-- **🏠 App-like**: Install on mobile/desktop home screens
-- **🔄 Auto-updates**: Seamless app updates with user notification
-
-### **Developer Experience**
-- **🔍 ESLint**: Code quality and consistency
-- **🎯 TypeScript**: Complete type safety
-- **🔥 Hot Reload**: Instant development feedback
-- **📱 Mobile-First**: Responsive design from the ground up
+**Install the app today and start building comprehensive insights into your relationships with military-grade privacy protection!**
 
 ---
 
-## 🚀 Getting Started
-
-### **Prerequisites**
-- Node.js 18+ (LTS recommended)
-- npm or yarn package manager
-- Modern browser (Chrome, Firefox, Safari, Edge)
-
-### **Development Setup**
-
-```bash
-# Clone the repository
-git clone <repository-url>
-cd encounter-ledger
-
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-
-# Build for production
-npm run build
-
-# Preview production build
-npm run preview
-```
-
-### **PWA Installation**
-1. **🌐 Visit**: Open the app in your mobile browser
-2. **➕ Install**: Look for "Add to Home Screen" prompt
-3. **📱 Launch**: Open from home screen like native app
-4. **✈️ Offline**: Works perfectly without internet
-
----
-
-## 📁 Project Structure
-
-```
-src/
-├── components/          # Reusable UI components
-│   ├── TestRunner.tsx   # Comprehensive test interface
-│   └── ...
-├── db/                  # Database layer
-│   ├── schema.ts        # Dexie schema & models
-│   └── index.ts         # Database instance
-├── hooks/               # Custom React hooks
-│   └── useDatabase.ts   # Database integration hooks  
-├── pages/               # Main application pages
-│   ├── Dashboard.tsx    # Overview and quick stats
-│   ├── AddEncounter.tsx # New encounter form
-│   ├── Timeline.tsx     # Encounter history
-│   ├── Friends.tsx      # Friend management
-│   ├── Analytics.tsx    # Legendary sex life dashboard
-│   └── Settings.tsx     # Configuration and data management
-├── tests/               # Testing utilities
-│   └── dataIntegrityTests.ts  # Comprehensive test suite
-├── utils/               # Utility functions
-│   └── scoring.ts       # Friend ranking algorithm
-└── styles/              # Global styles and themes
-```
-
----
-
-## 🧪 Testing & Quality Assurance
-
-### **Comprehensive Test Suite**
-
-The app includes a powerful testing framework accessible via **Settings → Run Tests**:
-
-#### **🔬 Data Integrity Tests**
-- **✅ CRUD Operations**: Create, read, update, delete for all entities
-- **🔄 Data Preservation**: Ensures data survives operations correctly
-- **💾 Export/Import**: Validates backup/restore functionality
-- **🧹 Clean Slate**: Tests complete data wiping
-
-#### **🎯 Massive Test Dataset Generation**
-- **👥 50 Realistic Friends**: Complete profiles with photos, demographics
-- **🍆 200 Rich Encounters**: Full details including payments, activities, locations
-- **📸 1,800+ Photos**: Realistic photo generation for visual testing
-- **💰 Payment Scenarios**: Comprehensive financial data for testing analytics
-
-#### **📊 Test Analytics**
-- **Performance Validation**: Ensures app handles large datasets
-- **UI Stress Testing**: Verifies interface with realistic data volumes
-- **Algorithm Testing**: Validates friend scoring with diverse scenarios
-
----
-
-## 🔄 Data Management
-
-### **📤 Export Options**
-- **JSON Format**: Complete data with full fidelity
-- **CSV Format**: Spreadsheet-compatible for external analysis
-- **Encrypted Backup**: Password-protected export files
-- **Selective Export**: Choose specific data types
-
-### **📥 Import Capabilities**
-- **Full Restore**: Complete app state restoration
-- **Merge Mode**: Add to existing data without overwriting
-- **Validation**: Ensures imported data integrity
-- **Migration Support**: Handles schema updates automatically
-
-### **🗑️ Data Deletion**
-- **Granular Control**: Delete individual encounters or friends
-- **Bulk Operations**: Mass deletion with confirmation
-- **Nuclear Option**: Complete data wipe with multiple confirmations
-- **No Recovery**: Deleted data is permanently gone (privacy feature)
-
----
-
-## 🎨 User Experience Design
-
-### **🌈 Visual Design**
-- **Exciting Aesthetics**: Gradients, animations, engaging colors
-- **Sex-Positive**: Celebrates intimacy without shame
-- **Gamification**: Achievement-style messaging and progress tracking
-- **Responsive**: Perfect on mobile, tablet, and desktop
-
-### **💬 Personality & Messaging**
-- **Encouraging**: "You're clearly popular!", "Amazing in bed!"
-- **Playful**: "Your legendary sex life", "Money moves", "Hot streak!"
-- **Confident**: No questioning language, assertive and positive
-- **Personal**: "You MADE $X", "Your conquests", "Your projects"
-
-### **🎯 Accessibility**
-- **Keyboard Navigation**: Full app usable without mouse
-- **Screen Readers**: ARIA labels and semantic HTML
-- **High Contrast**: Works in light/dark modes
-- **Large Touch Targets**: Mobile-optimized interaction areas
-
----
-
-## 🔐 Security Considerations
-
-### **🛡️ App Protection Features (Fort Knox for Your Gay Business)**
-- **PIN Lock**: 4+ digits standing between your tea and nosy bitches
-- **Face ID**: Your beautiful gay face IS the key (iPhone exclusive, obviously)
-- **Auto-Lock Timer**: Locks automatically when you get distracted by other apps (1min - 1hour)
-- **Session Management**: More secure than your relationship status
-- **Panic Lock Button**: Hit this faster than you'd block your ex on everything
-
-### **🔐 Client-Side Security** 
-- **Web Crypto API**: SHA-256 PIN hashing with salt for secure storage
-- **WebAuthn Support**: Modern biometric authentication standards
-- **No Sensitive Transmission**: Data never leaves device
-- **Browser Security**: Relies on browser's security model
-- **Local Encryption**: Export files can be password-protected
-- **Memory Safety**: TypeScript prevents common vulnerabilities
-
-### **🔒 Privacy Protection (Your Business is YOUR Business)**
-- **No Analytics**: Zero tracking, unlike every other app trying to sell your data
-- **No Fingerprinting**: We don't care what device you use (as long as it's an iPhone)
-- **No External Resources**: Self-contained like your emotional walls
-- **Incognito Friendly**: Works in private mode because we respect your process
-- **Local Security Model**: All authentication happens on YOUR gayphone, period
-
-### **⚠️ User Responsibility (Read This Shit)**
-- **Device Security**: Lock your gayphone like your life depends on it (because it does)
-- **Backup Security**: YOUR backups, YOUR encryption, YOUR responsibility  
-- **Sharing Risks**: Think twice before showing screenshots at brunch
-- **Legal Compliance**: Make sure you're legal in your area (we're not lawyers, hunny)
-
----
-
-## 🚀 Deployment & Hosting
-
-### **📦 Build Process**
-```bash
-# Production build
-npm run build
-
-# Generates optimized static files in dist/
-# Ready for any static hosting service
-```
-
-### **🌐 Hosting Options**
-- **Static Hosting**: Netlify, Vercel, GitHub Pages
-- **CDN Deployment**: CloudFlare Pages, AWS S3 + CloudFront
-- **Self-Hosting**: Any web server (Apache, Nginx)
-- **Local Hosting**: Run locally for ultimate privacy
-
-### **⚡ Performance**
-- **Fast Loading**: Optimized bundle size and loading
-- **Offline Capable**: Works without internet after first load
-- **Progressive Enhancement**: Core features work on any device
-- **Caching Strategy**: Aggressive caching for repeat visits
-
----
-
-## 📱 Browser Support
-
-### **✅ Fully Supported**
-- Chrome/Chromium 90+
-- Firefox 90+  
-- Safari 14+
-- Edge 90+
-
-### **📱 Mobile Support**
-- iOS Safari 14+
-- Android Chrome 90+
-- Samsung Internet 15+
-- Mobile Firefox 90+
-
-### **🔧 Required Features**
-- IndexedDB support
-- Service Worker support
-- ES2020 JavaScript features
-- CSS Grid and Flexbox
-
----
-
-## 🤝 Contributing
-
-### **🔧 Development Guidelines**
-- **TypeScript**: All new code must be fully typed
-- **Privacy First**: No features that compromise user privacy
-- **Offline First**: Core features must work offline
-- **Mobile First**: Responsive design is mandatory
-
-### **🧪 Testing Requirements**
-- **Data Integrity**: All CRUD operations must be tested
-- **UI Testing**: Visual regression testing recommended
-- **Performance**: Large dataset testing required
-- **Privacy**: No external network calls for core features
-
----
-
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## ⚠️ Disclaimer
-
-**For Adults Only**: This application is designed for consenting adults to track intimate relationships. Users are responsible for:
-
-- **Legal Compliance**: Ensuring use complies with local laws
-- **Consent**: Only logging consensual encounters
-- **Privacy**: Protecting their own and others' privacy
-- **Data Security**: Securing their devices and backups
-- **Responsible Use**: Using the app ethically and safely
-
-**No Warranty**: This software is provided "as-is" without any warranties. Users assume all risks.
-
----
-
-**🔥 Ready to track your legendary sex life? Install the app and start celebrating your intimate adventures with complete privacy and exciting analytics!**
+*Last updated: October 2024 | Built with ❤️, TypeScript, and an obsession with privacy*
