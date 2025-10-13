@@ -71,7 +71,15 @@ Encounter Ledger is a **privacy-obsessed**, **offline-first** Progressive Web Ap
 - **💰 Money Moves**: Financial tracking with personality ("You MADE $X - worth every penny!")
 - **🔥 Recent Conquests**: Weekly/monthly activity with encouraging messaging
 
-#### 📱 **Timeline & History**
+#### � **Security & Privacy Protection**
+- **PIN Lock**: 4+ digit PIN protection for app access
+- **Biometric Authentication**: Face ID, Touch ID, fingerprint support
+- **Auto-Lock Timer**: Configurable inactivity timeout (1min - 1hour)
+- **Instant Lock**: Quick protection button when needed
+- **Session Management**: Secure temporary unlock state
+- **Local Security Model**: All authentication happens on-device
+
+#### �📱 **Timeline & History**
 - **Chronological View**: All encounters in reverse chronological order
 - **Advanced Filtering**: By date, rating, participants, beneficiary, payment status
 - **Search Functionality**: Find specific encounters quickly
@@ -110,7 +118,15 @@ Encounter Ledger is a **privacy-obsessed**, **offline-first** Progressive Web Ap
 
 ## 🎮 Workflow Examples
 
-### 📱 **Daily Usage Workflow**
+### � **Security Setup Workflow**
+
+1. **🔐 Set PIN**: Go to Settings → Security & Privacy → Set PIN
+2. **📱 Enable Biometrics**: Toggle biometric authentication for quick access
+3. **⏱️ Configure Auto-Lock**: Choose inactivity timeout (recommended: 5-15 minutes)
+4. **🔒 Test Lock**: Use "Lock App Now" button to verify security works
+5. **✅ Verify Unlock**: Test PIN and biometric unlock methods
+
+### �📱 **Daily Usage Workflow**
 
 1. **🔍 Quick Add**: Log new encounter in under 60 seconds
 2. **📊 Check Stats**: View your legendary dashboard for motivation
@@ -310,7 +326,16 @@ The app includes a powerful testing framework accessible via **Settings → Run 
 
 ## 🔐 Security Considerations
 
-### **🛡️ Client-Side Security**
+### **🛡️ App Protection Features**
+- **PIN Lock**: Set 4+ digit PIN to protect app access
+- **Biometric Authentication**: Face ID, Touch ID, or fingerprint unlock
+- **Auto-Lock Timer**: Automatically lock after inactivity (1min - 1hour)
+- **Session Management**: Secure session tokens with automatic expiration
+- **Lock Now Button**: Instantly lock app for quick protection
+
+### **🔐 Client-Side Security** 
+- **Web Crypto API**: SHA-256 PIN hashing with salt for secure storage
+- **WebAuthn Support**: Modern biometric authentication standards
 - **No Sensitive Transmission**: Data never leaves device
 - **Browser Security**: Relies on browser's security model
 - **Local Encryption**: Export files can be password-protected
@@ -321,6 +346,7 @@ The app includes a powerful testing framework accessible via **Settings → Run 
 - **No Fingerprinting**: No device identification attempts
 - **No External Resources**: Self-contained application
 - **Incognito Friendly**: Works in private browsing modes
+- **Local Security Model**: All authentication happens client-side
 
 ### **⚠️ User Responsibility**
 - **Device Security**: Users must secure their devices
