@@ -1,258 +1,512 @@
-# Encounter Ledger PWA
+# Encounter Ledger PWA# Encounter Ledger PWA
 
-A privacy-first Progressive Web App for logging and #### 🔒 **Security & Privacy Protection (Fort Knox fo### 🔒 **Secur### ### **�📱 iPhone Setup (The ONLY Supported Setup)**
+
+
+A privacy-first Progressive Web App for logging and tracking your social encounters with complete discretion and security.A privacy-first Progressive Web App for logging and #### 🔒 **Security & Privacy Protection (Fort Knox fo### 🔒 **Secur### ### **�📱 iPhone Setup (The ONLY Supported Setup)**
+
 ```bash
-# Install on YOUR iPhone (the gayphone):
+
+[![Security Dashboard](https://img.shields.io/badge/Security-Dashboard-green)](https://csbogdan.github.io/bbb/security-dashboard/) [![PWA Ready](https://img.shields.io/badge/PWA-Ready-blue)](/) [![Privacy First](https://img.shields.io/badge/Privacy-First-purple)](/) [![iPhone Optimized](https://img.shields.io/badge/iPhone-Optimized-black)](/)# Install on YOUR iPhone (the gayphone):
+
 # 1. Open Safari (the gay browser of choice)
-# 2. Navigate to your hosted app URL  
+
+## 🎯 Overview# 2. Navigate to your hosted app URL  
+
 # 3. Tap the Share button (that little square with an arrow that you use for thirst traps)
-# 4. Scroll and tap "Add to Home Screen" 
+
+Encounter Ledger is a **privacy-obsessed**, **iPhone-optimized** Progressive Web App designed for tracking and analyzing your social interactions with complete discretion. Think personal CRM meets analytics dashboard with zero privacy concerns.# 4. Scroll and tap "Add to Home Screen" 
+
 # 5. Name it something discrete like "Fitness Tracker" (wink wink)
-# 6. Now it's on your home screen looking like a real app because it IS
 
-# iPhone Excellence Features:
-# - Full screen mode (goodbye Safari, hello seamless gay experience)
-# - Custom splash screen (serving looks from boot up)
-# - Face ID integration (your face IS the password)
-# - Home screen installation (right next to Grindr where it belongs)
-# - Push notifications (if you're brave enough to enable them)
+> **📱 iPhone Optimized**: This app is designed and tested primarily for iPhone. While it works on other devices, the best experience is on iOS Safari.# 6. Now it's on your home screen looking like a real app because it IS
+
+
+
+### 🌟 Core Philosophy# iPhone Excellence Features:
+
+- **Privacy by Design**: Your data stays YOUR data, period# - Full screen mode (goodbye Safari, hello seamless gay experience)
+
+- **Offline-First**: Works in airplane mode and without internet# - Custom splash screen (serving looks from boot up)
+
+- **Security-Focused**: Multi-layer protection with biometric authentication# - Face ID integration (your face IS the password)
+
+- **Professional Analytics**: Turn your social data into meaningful insights# - Home screen installation (right next to Grindr where it belongs)
+
+- **iPhone Excellence**: Exclusively crafted for the iOS ecosystem# - Push notifications (if you're brave enough to enable them)
+
 # 
-# ⚠️  ANDROID GAYS: We love you but this queen only speaks iPhone. 
+
+---# ⚠️  ANDROID GAYS: We love you but this queen only speaks iPhone. 
+
 #     Maybe one day when you upgrade to the gayphone... 💅
-```ily Gay Usage Workflow**
 
-1. **🔍 Quick Add**: Log that new conquest faster than you can say "his name was..."  
+## ✨ Key Features```ily Gay Usage Workflow**
+
+
+
+### 🏠 Core Functionality1. **🔍 Quick Add**: Log that new conquest faster than you can say "his name was..."  
+
 2. **📊 Check Stats**: Admire your legendary dashboard and feel your power
-3. **👥 Browse Roster**: See which boys you've been neglecting lately
-4. **🏆 Track Progress**: Watch your rankings shift like the gay drama you live fortup Workflow (Protect Your Receipts)**
 
-1. **🔐 Set PIN**: Settings → Security & Privacy → Set PIN (don't use 1234, we see you)
-2. **📱 Enable Face ID**: Let your iPhone recognize your beautiful gay face
+#### 👥 Contact Management3. **👥 Browse Roster**: See which boys you've been neglecting lately
+
+- **Comprehensive Profiles**: Names, photos, notes, health data, and hosting capabilities4. **🏆 Track Progress**: Watch your rankings shift like the gay drama you live fortup Workflow (Protect Your Receipts)**
+
+- **Smart Search**: Find any contact in seconds with intelligent search
+
+- **Full Editing**: Update profiles with new information anytime1. **🔐 Set PIN**: Settings → Security & Privacy → Set PIN (don't use 1234, we see you)
+
+- **Privacy Controls**: Discrete storage with no external syncing2. **📱 Enable Face ID**: Let your iPhone recognize your beautiful gay face
+
 3. **⏱️ Configure Auto-Lock**: Set timeout (5-15 min recommended, unless you live dangerously)
-4. **🔒 Test Panic Lock**: Hit "Lock App Now" when your mom asks to borrow your phone
-5. **✅ Verify Everything**: Test Face ID and PIN because we're thorough like thatTea)**
-- **PIN Lock**: 4+ digit protection because your business is YOUR business, Mary
-- **Face ID**: Let your iPhone recognize your post-nut glow for instant access  
-- **Auto-Lock Timer**: Automatically locks when you inevitably forget (1min - 1hour)
-- **Panic Lock**: Hit that button faster than you block on Grindr
+
+#### 📝 Encounter Logging4. **🔒 Test Panic Lock**: Hit "Lock App Now" when your mom asks to borrow your phone
+
+- **Rich Details**: Date, duration, ratings, locations, participants, and activities5. **✅ Verify Everything**: Test Face ID and PIN because we're thorough like thatTea)**
+
+- **Payment Tracking**: Financial aspects with multi-currency support and conversion- **PIN Lock**: 4+ digit protection because your business is YOUR business, Mary
+
+- **Safety Logging**: Health and safety accountability features- **Face ID**: Let your iPhone recognize your post-nut glow for instant access  
+
+- **Photo Memories**: Add visual memories (stored locally and securely)- **Auto-Lock Timer**: Automatically locks when you inevitably forget (1min - 1hour)
+
+- **Custom Tags**: Organize encounters with personalized tags- **Panic Lock**: Hit that button faster than you block on Grindr
+
 - **Session Management**: Secure like your DMs should be
-- **Local Security Model**: Everything stays on YOUR gayphone where it belongsng social interactions with friends.
 
-## Features
+#### 📊 Professional Analytics Dashboard- **Local Security Model**: Everything stays on YOUR gayphone where it belongsng social interactions with friends.
 
-- **Offline-First**: All data stored locally in IndexedDB
-- **Privacy-Focused**: No backend, no tracking, your data stays on your device
-- **PWA-Ready**: Installable on mobile and desktop
+- **Performance Metrics**: Comprehensive statistics and insights
+
+- **Top Performers**: Ranked lists based on sophisticated algorithms## Features
+
+- **Recent Activity**: Chronological activity tracking and patterns
+
+- **Quality Analysis**: Rating distributions and performance analysis- **Offline-First**: All data stored locally in IndexedDB
+
+- **Financial Tracking**: Payment analysis with personality and insights- **Privacy-Focused**: No backend, no tracking, your data stays on your device
+
+- **Trend Analysis**: Weekly, monthly, and custom period analytics- **PWA-Ready**: Installable on mobile and desktop
+
 - **Friend Scoring**: Algorithm to rank friendships based on multiple factors
-- **Rich Analytics**: Charts and insights about your social interactions
-- **Export/Import**: Backup and restore your data
 
-## Tech Stack
+#### 🔒 Security & Privacy Protection- **Rich Analytics**: Charts and insights about your social interactions
 
-- **Frontend**: React + Vite + TypeScript
-- **Database**: Dexie.js (IndexedDB wrapper)  
+- **PIN Lock**: 4+ digit PIN protection for app access- **Export/Import**: Backup and restore your data
+
+- **Biometric Authentication**: Face ID, Touch ID, fingerprint support
+
+- **Auto-Lock Timer**: Configurable inactivity timeout (1min - 1hour)## Tech Stack
+
+- **Instant Lock**: Quick protection button for emergencies
+
+- **Session Management**: Secure temporary unlock state management- **Frontend**: React + Vite + TypeScript
+
+- **Local Security Model**: All authentication happens on-device only- **Database**: Dexie.js (IndexedDB wrapper)  
+
 - **Styling**: Tailwind CSS
-- **PWA**: vite-plugin-pwa with Workbox
+
+---- **PWA**: vite-plugin-pwa with Workbox
+
 - **Date Handling**: Day.js
+
+## 📱 Installation Guide
 
 ## React Compiler
 
+### iPhone Setup (Recommended)
+
 The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-# 🏳️‍🌈 Encounter Ledger PWA - The Gayphone Edition
+```bash
 
-> **Your Legendary Gay Sex Life Dashboard** - The most EXTRA Progressive Web App for logging, tracking, and absolutely SERVING your intimate adventures with complete discretion and the most ICONIC analytics this side of Fire Island.
+# Install on iPhone:# 🏳️‍🌈 Encounter Ledger PWA - The Gayphone Edition
 
-[![Gay AF](https://img.shields.io/badge/Gay-AF-rainbow)](/) [![iPhone Exclusive](https://img.shields.io/badge/iPhone-Only-pink)](/) [![Privacy First](https://img.shields.io/badge/Privacy-First-green)](/) [![Offline Slay](https://img.shields.io/badge/Offline-Slay-blue)](/) [![PWA Queen](https://img.shields.io/badge/PWA-Queen-purple)]() [![Gay Safety Audit](https://img.shields.io/badge/Gay%20Safety-PENDING%20FIRST%20RUN-blue)](docs/SAFETY-AUDIT.md)
+1. Open Safari (recommended browser)
 
-## 🎯 Overview
+2. Navigate to your hosted app URL  > **Your Legendary Gay Sex Life Dashboard** - The most EXTRA Progressive Web App for logging, tracking, and absolutely SERVING your intimate adventures with complete discretion and the most ICONIC analytics this side of Fire Island.
 
-Encounter Ledger is the **most ICONIC**, **privacy-obsessed**, **gayphone-exclusive** Progressive Web App designed for the gays who want to track, analyze, and absolutely CELEBRATE their legendary conquests with complete discretion. Think Grindr analytics meets personal CRM with a PhD in serving looks and zero privacy concerns.
+3. Tap the Share button (square with arrow icon)
 
-> **⚠️ GAYPHONE EXCLUSIVE**: This app was designed exclusively for and tested only on iPhones (aka the official gay phone). We love our Android gays, but this queen only speaks iOS. 📱✨
+4. Scroll down and tap "Add to Home Screen" [![Gay AF](https://img.shields.io/badge/Gay-AF-rainbow)](/) [![iPhone Exclusive](https://img.shields.io/badge/iPhone-Only-pink)](/) [![Privacy First](https://img.shields.io/badge/Privacy-First-green)](/) [![Offline Slay](https://img.shields.io/badge/Offline-Slay-blue)](/) [![PWA Queen](https://img.shields.io/badge/PWA-Queen-purple)]() [![Gay Safety Audit](https://img.shields.io/badge/Gay%20Safety-PENDING%20FIRST%20RUN-blue)](docs/SAFETY-AUDIT.md)
 
-### 🌈 **Core Gay Philosophy**
-- **Privacy by Design**: Your tea stays YOUR tea, period
-- **Offline-First**: Works in airplane mode because we know you travel for dick
-- **Gay-Positive**: Celebrates getting your back blown out with zero judgment and maximum celebration
+5. Choose a discrete name like "Personal Tracker"
+
+6. Tap "Add" - now it appears on your home screen like a native app## 🎯 Overview
+
+
+
+# iPhone Features:Encounter Ledger is the **most ICONIC**, **privacy-obsessed**, **gayphone-exclusive** Progressive Web App designed for the gays who want to track, analyze, and absolutely CELEBRATE their legendary conquests with complete discretion. Think Grindr analytics meets personal CRM with a PhD in serving looks and zero privacy concerns.
+
+- Full screen mode (no Safari UI)
+
+- Custom splash screen> **⚠️ GAYPHONE EXCLUSIVE**: This app was designed exclusively for and tested only on iPhones (aka the official gay phone). We love our Android gays, but this queen only speaks iOS. 📱✨
+
+- Face ID/Touch ID integration
+
+- Home screen icon### 🌈 **Core Gay Philosophy**
+
+- Offline functionality- **Privacy by Design**: Your tea stays YOUR tea, period
+
+- Push notifications (optional)- **Offline-First**: Works in airplane mode because we know you travel for dick
+
+```- **Gay-Positive**: Celebrates getting your back blown out with zero judgment and maximum celebration
+
 - **Gamified Experience**: Turn your conquests into a legendary dashboard that would make RuPaul proud
-- **iPhone Excellence**: Exclusively crafted for the gayphone because we have TASTE
 
----
+---- **iPhone Excellence**: Exclusively crafted for the gayphone because we have TASTE
 
-## ✨ Key Features
 
-### 🏠 **Core Functionality**
 
-#### 👥 **Friend Management (aka Your Roster)**
-- **Comprehensive Profiles**: Name, thirst traps, Instagram handles, what they do for coin, and how gay they are
-- **Health Tracking**: PrEP status (because we're responsible sluts), STI testing dates, and safety tea
+## 🛡️ Security Features---
+
+
+
+### 🔐 Multi-Layer Protection## ✨ Key Features
+
+
+
+#### Authentication Options### 🏠 **Core Functionality**
+
+- **PIN Protection**: 4-digit minimum PIN with secure hashing
+
+- **Biometric Auth**: Face ID, Touch ID, fingerprint support#### 👥 **Friend Management (aka Your Roster)**
+
+- **Auto-Lock**: Configurable timeout from 1 minute to 1 hour- **Comprehensive Profiles**: Name, thirst traps, Instagram handles, what they do for coin, and how gay they are
+
+- **Instant Lock**: Emergency lock button for immediate protection- **Health Tracking**: PrEP status (because we're responsible sluts), STI testing dates, and safety tea
+
 - **Hosting Capabilities**: Track who has the good apartment and who's still living with roommates
-- **Smart Search**: Find that one twink from last Tuesday in 0.2 seconds
-- **Full Editing**: Update when someone gets a glow-up or falls off
 
-#### 🍆 **Encounter Logging (The Receipt System)**
-- **Rich Details**: Date, how long you lasted, rating (1-5 flames), where you served, who was there
+#### Privacy Safeguards- **Smart Search**: Find that one twink from last Tuesday in 0.2 seconds
+
+- **No Data Collection**: Zero analytics, telemetry, or tracking- **Full Editing**: Update when someone gets a glow-up or falls off
+
+- **No Backend**: Absolutely no server storage of personal data
+
+- **No Accounts**: No registration, login, or email verification#### 🍆 **Encounter Logging (The Receipt System)**
+
+- **Local-Only**: Works 100% offline after initial installation- **Rich Details**: Date, how long you lasted, rating (1-5 flames), where you served, who was there
+
 - **Activity Tracking**: Every gay sexual activity from vanilla to "girl what were you thinking"
-- **Payment Integration**: Track sugar daddy moments and OnlyFans contributions with currency conversion
+
+---- **Payment Integration**: Track sugar daddy moments and OnlyFans contributions with currency conversion
+
 - **Beneficiary Tracking**: Who got wrecked the most (you/them/both serving equally)
-- **Kinkiness Scale**: Rate adventure level from "missionary Mary" to "call the fire department"
+
+## 🎮 Usage Workflows- **Kinkiness Scale**: Rate adventure level from "missionary Mary" to "call the fire department"
+
 - **Safety Logging**: Rubber tracking and PrEP accountability 
-- **Photo Memories**: Add thirst trap evidence (keep it spicy but legal)
+
+### 🔐 Security Setup- **Photo Memories**: Add thirst trap evidence (keep it spicy but legal)
+
 - **Tag System**: Custom tags like "daddy issues", "athletic", "could not shut up"
 
-#### 📊 **Legendary Gay Analytics Dashboard**
-- **🔥 Your Legendary Gay Sex Life**: Statistics that would make Kinsey blush, served with MAXIMUM attitude
-- **🏆 Top 10 Performers**: Your hall of fame ranked by a gay algorithm that knows what's up
-- **🆕 Newest Additions**: Fresh meat chronologically listed (last 10 conquests)
-- **⭐ Performance Ratings**: Rainbow bar charts showing who brought the FIRE and who was mid
+1. **Initial Setup**: Open Settings → Security & Privacy
+
+2. **Set PIN**: Create a strong 4+ digit PIN (avoid obvious patterns)#### 📊 **Legendary Gay Analytics Dashboard**
+
+3. **Enable Biometrics**: Toggle Face ID/Touch ID for quick access- **🔥 Your Legendary Gay Sex Life**: Statistics that would make Kinsey blush, served with MAXIMUM attitude
+
+4. **Configure Auto-Lock**: Set inactivity timeout (recommended: 5-15 minutes)- **🏆 Top 10 Performers**: Your hall of fame ranked by a gay algorithm that knows what's up
+
+5. **Test Security**: Use "Lock App Now" to verify protection works- **🆕 Newest Additions**: Fresh meat chronologically listed (last 10 conquests)
+
+6. **Verify Access**: Test both PIN and biometric unlock methods- **⭐ Performance Ratings**: Rainbow bar charts showing who brought the FIRE and who was mid
+
 - **😈 Pleasure Distribution**: Scientific analysis of who got absolutely DEMOLISHED
-- **💰 Money Moves**: Sugar tracking with personality ("You EARNED $420 - rent is paid, queen!")
+
+### 📅 Daily Usage- **💰 Money Moves**: Sugar tracking with personality ("You EARNED $420 - rent is paid, queen!")
+
 - **🔥 Recent Conquests**: Weekly/monthly activity with encouraging gay affirmations
 
-#### � **Security & Privacy Protection**
-- **PIN Lock**: 4+ digit PIN protection for app access
-- **Biometric Authentication**: Face ID, Touch ID, fingerprint support
-- **Auto-Lock Timer**: Configurable inactivity timeout (1min - 1hour)
-- **Instant Lock**: Quick protection button when needed
-- **Session Management**: Secure temporary unlock state
-- **Local Security Model**: All authentication happens on-device
+1. **Quick Entry**: Log new encounters in under 60 seconds
 
-#### �📱 **Timeline & History**
+2. **Review Dashboard**: Check your analytics for insights and patterns#### � **Security & Privacy Protection**
+
+3. **Browse Contacts**: See your connection history and rankings- **PIN Lock**: 4+ digit PIN protection for app access
+
+4. **Update Information**: Edit profiles and encounter details as needed- **Biometric Authentication**: Face ID, Touch ID, fingerprint support
+
+- **Auto-Lock Timer**: Configurable inactivity timeout (1min - 1hour)
+
+---- **Instant Lock**: Quick protection button when needed
+
+- **Session Management**: Secure temporary unlock state
+
+## 💾 Backup & Data Management- **Local Security Model**: All authentication happens on-device
+
+
+
+### 📤 Export Options#### �📱 **Timeline & History**
+
 - **Chronological View**: All encounters in reverse chronological order
-- **Advanced Filtering**: By date, rating, participants, beneficiary, payment status
-- **Search Functionality**: Find specific encounters quickly
-- **Edit Capabilities**: Modify any encounter details
-- **Photo Gallery**: Visual timeline of memories
+
+#### Quick Export (5 seconds)- **Advanced Filtering**: By date, rating, participants, beneficiary, payment status
+
+1. **Settings** → **Data Management** → **Export Data**- **Search Functionality**: Find specific encounters quickly
+
+2. **Choose Format**: JSON (complete) or CSV (spreadsheet-friendly)- **Edit Capabilities**: Modify any encounter details
+
+3. **Save Location**: Files app, AirDrop, or cloud storage- **Photo Gallery**: Visual timeline of memories
+
+4. **File Size**: Typically 1-5MB depending on data volume
 
 #### ⚙️ **Settings & Customization**
-- **Scoring Algorithm**: Customize friend ranking weights (frequency, recency, quality, mutuality)
-- **Activity Management**: Add custom sexual activities to the predefined list
-- **Theme Support**: Light/dark mode toggle
-- **Privacy Controls**: Data export/import, complete data clearing
+
+#### Encrypted Backup (Recommended for Security)- **Scoring Algorithm**: Customize friend ranking weights (frequency, recency, quality, mutuality)
+
+1. **Export Data** → **Enable Encryption**- **Activity Management**: Add custom sexual activities to the predefined list
+
+2. **Strong Password**: Create memorable but secure password- **Theme Support**: Light/dark mode toggle
+
+3. **Multiple Locations**: Save to iCloud, Google Drive, email- **Privacy Controls**: Data export/import, complete data clearing
+
+4. **Regular Schedule**: Monthly exports recommended
+
+---
 
 ---
 
 ## 🛡️ Privacy & Security
 
+## 🛠️ Technical Stack
+
 ### 🔐 **Zero Data Collection (We're Not the FBI, Hunny)**
-- **No Backend**: Absolutely no server snooping on your gay business 
-- **No Tracking**: Zero analytics, telemetry, or Big Brother nonsense
-- **No Accounts**: No registration, no login, no "verify your email" bullshit
-- **No Network**: Works 100% offline because airplane mode is for more than just flying
+
+### Frontend Framework- **No Backend**: Absolutely no server snooping on your gay business 
+
+- **⚛️ React 18**: Latest React with hooks, concurrent features, and Suspense- **No Tracking**: Zero analytics, telemetry, or Big Brother nonsense
+
+- **🔷 TypeScript**: Full type safety and enhanced developer experience- **No Accounts**: No registration, no login, no "verify your email" bullshit
+
+- **⚡ Vite**: Lightning-fast build tool and development server- **No Network**: Works 100% offline because airplane mode is for more than just flying
+
+- **🎨 Tailwind CSS**: Utility-first CSS with custom design system
 
 ### 🏠 **Local-Only Storage (Your iPhone Vault)**
-- **IndexedDB**: All tea stored in your gayphone's secure vault
-- **Device-Bound**: Your receipts stay on YOUR device, period
-- **Encryption Ready**: Export backups more secure than your DMs
-- **Manual Control**: You're the CEO, CFO, and CTO of your own data empire
+
+### Data & Storage- **IndexedDB**: All tea stored in your gayphone's secure vault
+
+- **🗄️ Dexie.js**: Powerful IndexedDB wrapper with full TypeScript support- **Device-Bound**: Your receipts stay on YOUR device, period
+
+- **📦 Local-First**: Zero external dependencies for core functionality- **Encryption Ready**: Export backups more secure than your DMs
+
+- **🔄 Real-Time**: Live updates across all app components- **Manual Control**: You're the CEO, CFO, and CTO of your own data empire
+
+- **📊 Computed Analytics**: Real-time statistics and insights calculation
 
 ### 🚨 **Data Management**
-- **Full Export**: Download complete data as JSON/CSV
-- **Secure Import**: Restore from backup files
-- **Complete Wipe**: Nuclear option to delete everything
-- **Version Control**: Automatic backup prompts before major changes
+
+### PWA Features- **Full Export**: Download complete data as JSON/CSV
+
+- **📱 vite-plugin-pwa**: Complete Progressive Web App capabilities- **Secure Import**: Restore from backup files
+
+- **⚙️ Workbox**: Advanced service worker for robust offline functionality- **Complete Wipe**: Nuclear option to delete everything
+
+- **🏠 Native Feel**: Full home screen installation on mobile and desktop- **Version Control**: Automatic backup prompts before major changes
+
+- **🔄 Auto-Updates**: Seamless app updates with user notification system
+
+---
 
 ---
 
 ## 🎮 Workflow Examples
 
+## 🚀 Development Setup
+
 ### � **Security Setup Workflow**
 
-1. **🔐 Set PIN**: Go to Settings → Security & Privacy → Set PIN
-2. **📱 Enable Biometrics**: Toggle biometric authentication for quick access
-3. **⏱️ Configure Auto-Lock**: Choose inactivity timeout (recommended: 5-15 minutes)
+### Prerequisites
+
+- **Node.js 18+** (LTS version recommended)1. **🔐 Set PIN**: Go to Settings → Security & Privacy → Set PIN
+
+- **npm or yarn** package manager2. **📱 Enable Biometrics**: Toggle biometric authentication for quick access
+
+- **Modern Browser** (Chrome 90+, Firefox 90+, Safari 14+, Edge 90+)3. **⏱️ Configure Auto-Lock**: Choose inactivity timeout (recommended: 5-15 minutes)
+
 4. **🔒 Test Lock**: Use "Lock App Now" button to verify security works
-5. **✅ Verify Unlock**: Test PIN and biometric unlock methods
 
-### �📱 **Daily Usage Workflow**
+### Getting Started5. **✅ Verify Unlock**: Test PIN and biometric unlock methods
 
-1. **🔍 Quick Add**: Log new encounter in under 60 seconds
-2. **📊 Check Stats**: View your legendary dashboard for motivation
+
+
+```bash### �📱 **Daily Usage Workflow**
+
+# Clone and navigate to project
+
+git clone <repository-url>1. **🔍 Quick Add**: Log new encounter in under 60 seconds
+
+cd encounter-ledger2. **📊 Check Stats**: View your legendary dashboard for motivation
+
 3. **👥 Browse Friends**: See who you haven't connected with recently
-4. **🏆 Track Progress**: Watch your friend rankings evolve
+
+# Install all dependencies4. **🏆 Track Progress**: Watch your friend rankings evolve
+
+npm install
 
 ### 🎯 **Friend Scoring Algorithm**
 
-**Dynamic ranking based on 4 weighted factors:**
+# Start development server with hot reload
+
+npm run dev**Dynamic ranking based on 4 weighted factors:**
+
+
+
+# Build optimized production version```
+
+npm run buildFinal Score = (0.35 × Frequency) + (0.25 × Recency) + (0.30 × Quality) + (0.10 × Mutuality)
 
 ```
-Final Score = (0.35 × Frequency) + (0.25 × Recency) + (0.30 × Quality) + (0.10 × Mutuality)
-```
 
-- **🔄 Frequency**: How often you meet (encounters per month)
+# Preview production build locally
+
+npm run preview- **🔄 Frequency**: How often you meet (encounters per month)
+
 - **📅 Recency**: How recently you last met (decay over time)  
-- **⭐ Quality**: Average encounter rating (1-5 stars)
-- **🤝 Mutuality**: Balance of who benefits (rewards mutual pleasure)
+
+# Run comprehensive test suite- **⭐ Quality**: Average encounter rating (1-5 stars)
+
+npm run test- **🤝 Mutuality**: Balance of who benefits (rewards mutual pleasure)
+
+```
 
 *Weights are fully customizable in Settings*
 
+---
+
 ### 💰 **Payment Tracking Workflow**
 
+## 📱 Browser Compatibility
+
 1. **💳 Log Payment**: Record amount, method, currency, type
-2. **🔄 Auto-Convert**: Automatic USD conversion for analytics
-3. **📊 Track Trends**: See earning/spending patterns
-4. **🎯 Net Analysis**: Profit vs investment with attitude
 
-### 🔒 **Privacy-First Workflow**
+### ✅ Fully Supported Browsers2. **🔄 Auto-Convert**: Automatic USD conversion for analytics
 
-1. **📱 Install**: Add to home screen like any app
-2. **✈️ Go Offline**: Airplane mode, still works perfectly
-3. **💾 Regular Backups**: Export encrypted backups monthly
-4. **🧹 Clean Slate**: Wipe data anytime, no recovery possible
+- **Chrome/Chromium 90+**: Full feature support with optimal performance3. **📊 Track Trends**: See earning/spending patterns
+
+- **Firefox 90+**: Complete functionality with excellent privacy features4. **🎯 Net Analysis**: Profit vs investment with attitude
+
+- **Safari 14+**: Native iOS integration with Face ID support
+
+- **Edge 90+**: Full compatibility with Windows Hello integration### 🔒 **Privacy-First Workflow**
+
+
+
+### 📱 Mobile Platform Support1. **📱 Install**: Add to home screen like any app
+
+- **iOS Safari 14+**: **Primary platform** with full PWA capabilities2. **✈️ Go Offline**: Airplane mode, still works perfectly
+
+- **Android Chrome 90+**: Complete feature parity with iOS3. **💾 Regular Backups**: Export encrypted backups monthly
+
+- **Samsung Internet 15+**: Full support with Samsung Pass integration4. **🧹 Clean Slate**: Wipe data anytime, no recovery possible
+
+- **Mobile Firefox 90+**: Privacy-focused browsing with full functionality
+
+---
 
 ---
 
 ## 💾 **Backup & Restore Guide**
 
+## 🔐 Privacy & Security Details
+
 > **⚠️ CRITICAL**: Your data lives ONLY on your gayphone. No cloud backup = data loss if your phone dies. Back that shit up regularly!
 
-### 📤 **Creating Backups**
+### 🛡️ Zero Data Collection Policy
 
-#### **🔹 Quick Backup (5 seconds)**
-1. **Open Settings** → **Data Management**
+- **No Analytics**: Absolutely zero usage tracking or behavioral analysis### 📤 **Creating Backups**
+
+- **No Telemetry**: No performance metrics or crash reporting sent anywhere
+
+- **No Fingerprinting**: No device identification or user profiling#### **🔹 Quick Backup (5 seconds)**
+
+- **No External Requests**: Self-contained app with no network dependencies1. **Open Settings** → **Data Management**
+
 2. **Tap "Export Data"** (or "Share Data" on iPhone)
-3. **Choose format**: JSON (complete) or CSV (spreadsheet-friendly)
-4. **Save to Files app** or **AirDrop to Mac/iPad**
 
-#### **🔸 Encrypted Backup (Recommended)**
-1. **Settings** → **Data Management** → **Export Data**
+### 🏠 Local-First Architecture3. **Choose format**: JSON (complete) or CSV (spreadsheet-friendly)
+
+- **Device-Only Storage**: All data remains on your device permanently4. **Save to Files app** or **AirDrop to Mac/iPad**
+
+- **No Cloud Dependencies**: Works completely offline after installation
+
+- **Manual Control**: You decide when and how to backup or share data#### **🔸 Encrypted Backup (Recommended)**
+
+- **No Automatic Sync**: Prevents accidental data exposure or leaks1. **Settings** → **Data Management** → **Export Data**
+
 2. **Check "Encrypt Backup"** checkbox
-3. **Enter strong password** (write it down somewhere safe!)
+
+---3. **Enter strong password** (write it down somewhere safe!)
+
 4. **Export** → Creates password-protected file
-5. **Store in iCloud Drive, Dropbox, or email to yourself**
 
-#### **🏳️‍🌈 Pro Gay Tips:**
+## 📄 Legal & Compliance5. **Store in iCloud Drive, Dropbox, or email to yourself**
+
+
+
+### ⚠️ Important Disclaimers#### **🏳️‍🌈 Pro Gay Tips:**
+
 - **Monthly Ritual**: Export on the 1st of every month
-- **Discrete Names**: Save as "fitness_data_oct25.json" not "gay_sex_log.json"
-- **Multiple Locations**: iCloud + Google Drive + email backup
-- **Before Major Updates**: Always backup before app updates
 
-### 📥 **Restoring Backups**
+**For Adults Only**: This application is designed exclusively for consenting adults to track personal relationships and social interactions. Users are fully responsible for:- **Discrete Names**: Save as "fitness_data_oct25.json" not "gay_sex_log.json"
+
+- **Multiple Locations**: iCloud + Google Drive + email backup
+
+- **Legal Compliance**: Ensuring all usage complies with local, state, and federal laws- **Before Major Updates**: Always backup before app updates
+
+- **Consent & Privacy**: Only logging consensual encounters and respecting others' privacy
+
+- **Data Protection**: Securing their devices, backups, and exported data appropriately### 📥 **Restoring Backups**
+
+- **Ethical Use**: Using the application responsibly, ethically, and within legal boundaries
 
 #### **🔹 Fresh Install Restore**
-1. **Install app** on new gayphone
+
+**No Warranty Provided**: This software is provided "as-is" without warranties of any kind. Users assume all risks.1. **Install app** on new gayphone
+
 2. **Settings** → **Data Management** → **Import Data**
-3. **Select backup file** from Files app
+
+### 📜 License3. **Select backup file** from Files app
+
 4. **Enter password** (if encrypted)
-5. **Tap "Import"** → All your legendary data is back!
 
-#### **🔸 Partial Restore (Add to existing data)**
+This project is licensed under the **MIT License** - see the LICENSE file for complete details.5. **Tap "Import"** → All your legendary data is back!
+
+
+
+---#### **🔸 Partial Restore (Add to existing data)**
+
 1. **Current data stays intact**
-2. **Import process adds** new encounters and friends
-3. **Duplicates are detected** and handled automatically
-4. **Review imported data** in Timeline
 
-#### **⚠️ Emergency Restore Process:**
-```
+## 🔗 Additional Resources2. **Import process adds** new encounters and friends
+
+3. **Duplicates are detected** and handled automatically
+
+### 📚 Documentation Links4. **Review imported data** in Timeline
+
+- **🛡️ [Security Dashboard](https://csbogdan.github.io/bbb/security-dashboard/)**: Live security monitoring and audit results
+
+- **🔍 [GitHub Repository](https://github.com/csbogdan/bbb)**: Source code, issues, and development progress#### **⚠️ Emergency Restore Process:**
+
+- **🤖 [CI/CD Pipeline](https://github.com/csbogdan/bbb/actions)**: Automated testing and deployment status```
+
 Phone died/stolen → New iPhone → Download app → 
-Import backup → Back in business in 2 minutes
+
+---Import backup → Back in business in 2 minutes
+
 ```
+
+**🚀 Ready to take control of your social data with complete privacy and professional analytics? Install the app and start building your comprehensive relationship insights today!**
 
 ### 📋 **What Gets Backed Up**
 
+---
+
 #### **✅ Included in Backup:**
-- **All Encounters**: Every legendary session with full details
+
+*Last updated: October 2024 | Version 1.0 | Built with ❤️ and privacy in mind*- **All Encounters**: Every legendary session with full details
 - **Friend Profiles**: Names, photos, notes, health data, hosting info
 - **Interaction Types**: Your custom sexual activities list
 - **App Settings**: Scoring weights, themes, default values
