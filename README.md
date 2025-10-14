@@ -41,7 +41,9 @@ And if it makes someone giggle while they're opening the app? Even better.
 • [📱 Getting Started Guide](#getting-started-guide)  
 • [🔐 Security & Privacy](#security--privacy)  
 • [📊 Understanding Your Dashboard](#understanding-your-dashboard)  
-• [💾 Backup & Data Export](#backup--data-export)  
+• [�️ Map View Guide](#map-view-guide)  
+• [�💾 Backup & Data Export](#backup--data-export)  
+• [📱 Device Transfer Guide](#device-transfer-guide)  
 • [🔄 Daily Usage Tips](#daily-usage-tips)  
 • [🛠️ Technical Details](#technical-details)  
 • [⚖️ Legal & Safety](#legal--safety)  
@@ -100,6 +102,9 @@ Track your sugar daddy moments and OnlyFans contributions
 
 **Safety Accountability**  
 PrEP tracking and rubber accountability (because we're responsible sluts)
+
+**☁️ Cloud Backup**  
+Enterprise-grade Azure cloud storage for your legendary data
 
 ---
 
@@ -364,7 +369,172 @@ App leaves no evidence when closed
 
 ---
 
-## 🔄 Daily Usage Tips
+## � Device Transfer Guide
+*Moving Your Gay Empire to a New iPhone*
+
+### Moving to a New Gayphone
+*Because Upgrades are Mandatory*
+
+---
+
+### 🔄 Method 1: Azure Cloud Backup (Recommended)
+*The Professional Move*
+
+**Before Getting New Phone:**
+1. **Create Azure Backup**
+   - Open Settings → Azure Backup
+   - Ensure your Azure credentials are configured
+   - Tap "Create Backup" to upload your data to the cloud
+   - Note the backup timestamp for reference
+
+**On Your New Phone:**
+1. **Install the App**
+   - Use Safari to navigate to the app URL
+   - Add to Home Screen following the installation guide
+   
+2. **Configure Azure**
+   - Open Settings → Azure Backup
+   - Enter the same Azure Storage credentials
+   - Tap "Test Connection" to verify setup
+
+3. **Restore Your Data**
+   - View available backups in the list
+   - Select your most recent backup
+   - Tap "Restore" to download all your legendary data
+   - Wait for completion (usually seconds to minutes)
+
+**Why Azure is Superior:**
+- **Accessible Anywhere**: Download to any device with internet
+- **Enterprise Security**: Bank-level encryption and redundancy
+- **Automatic Versioning**: Multiple backup timestamps available
+- **Cross-Platform Ready**: Works on any device that can run the app
+
+---
+
+### 🔄 Method 2: iCloud Files Transfer
+*The Apple Ecosystem Play*
+
+**Backup Process:**
+1. **Export Data**
+   - Open Settings → Data Export
+   - Choose "JSON Export" for complete data
+   - Tap "Export" and save to Files app
+
+2. **Save to iCloud**
+   - In Files app, move the exported file to iCloud Drive
+   - Create a folder like "Load Down Backups" for organization
+   - Verify the file synced to iCloud (check other devices)
+
+**Restore Process:**
+1. **Access iCloud File**
+   - On new phone, open Files app
+   - Navigate to your backup folder in iCloud Drive
+   - Download the backup file locally
+
+2. **Import to App**
+   - Open The Load Down
+   - Go to Settings → Data Import
+   - Select "Import JSON" and choose your backup file
+   - Confirm import and wait for processing
+
+**iCloud Benefits:**
+- **Seamless Apple Integration**: Works with your existing Apple ID
+- **Automatic Sync**: Files appear on all your Apple devices
+- **No Additional Setup**: Uses your existing iCloud storage
+- **Familiar Interface**: Native iOS Files app experience
+
+---
+
+### 📋 Transfer Checklist
+*Don't Forget Anything Important*
+
+**Before Transfer:**
+- [ ] Create fresh Azure backup or export latest JSON
+- [ ] Verify backup file size and timestamp
+- [ ] Note your current app settings and preferences
+- [ ] Screenshot any custom configurations
+- [ ] Test backup accessibility from another device
+
+**After Transfer:**
+- [ ] Verify all encounters transferred correctly
+- [ ] Check friend profiles and photos loaded
+- [ ] Test map functionality with location data
+- [ ] Confirm settings match your preferences
+- [ ] Update Azure backup configuration if needed
+- [ ] Create a new backup on the new device
+
+**Pro Tips:**
+- [ ] Keep old phone until transfer is 100% confirmed
+- [ ] Create backup before AND after successful transfer
+- [ ] Test all major functions before relying on new device
+- [ ] Update any saved shortcuts or automation
+
+---
+
+### 🚨 Emergency Recovery
+*When Things Go Sideways*
+
+**If Azure Backup Fails:**
+1. Try iCloud Files method as backup
+2. Check your Azure credentials and permissions
+3. Verify internet connection and try again
+4. Contact Azure support if storage account issues persist
+
+**If iCloud Transfer Fails:**
+1. Ensure file is properly synced to iCloud
+2. Try downloading file again to new device
+3. Verify JSON file isn't corrupted (should be valid JSON)
+4. Use Azure backup as fallback option
+
+**Data Verification:**
+- Compare encounter counts between devices
+- Spot-check recent encounters for accuracy
+- Verify friend profiles and ratings
+- Test search and filtering functions
+
+**Nuclear Option:**
+- Both methods failed? Start fresh and manually re-enter key data
+- Use CSV export for basic encounter list if available
+- Consider this a fresh start opportunity
+
+---
+
+### 🔐 Security During Transfer
+
+**Encryption Best Practices:**
+- Both Azure and iCloud use encryption in transit and at rest
+- JSON exports contain sensitive data - delete after successful import
+- Never email or text backup files to yourself
+- Use secure cloud storage only (Azure, iCloud, never Dropbox/Google)
+
+**Privacy Protection:**
+- Clear browser history after accessing backup files
+- Delete local backup files after successful import
+- Log out of cloud storage on shared computers
+- Verify new device security settings (PIN, Face ID, etc.)
+
+---
+
+### 🎯 Which Method to Choose?
+
+**Choose Azure Backup If:**
+- You want enterprise-grade security
+- You need access from multiple devices
+- You're comfortable with cloud storage setup
+- You want automatic versioning and timestamps
+
+**Choose iCloud Files If:**
+- You're all-in on Apple ecosystem
+- You prefer familiar iOS interfaces
+- You want zero additional account setup
+- You're doing a simple iPhone-to-iPhone transfer
+
+**Pro Move:**
+Use BOTH methods for maximum redundancy. Azure for primary backup/restore, iCloud as emergency fallback.
+
+---
+
+## �🔄 Daily Usage Tips
 
 ### 🌅 Morning Routine
 *Post-Hookup Analysis*
@@ -416,14 +586,171 @@ Plan your conquest strategy for the week
 
 ---
 
-## 💾 Backup & Data Export
+## �️ Map View Guide
+*Navigate Your Legendary Adventures*
 
-### Export Options
-*Because Receipts are Forever*
+### Interactive World Map
+*See Where the Magic Happened*
 
 ---
 
-### 📄 JSON Format
+### 🌍 Real Geographic Data
+
+**OpenStreetMap Integration**  
+Professional mapping with real streets, countries, and landmarks
+
+**Street-Level Detail**  
+See exact neighborhoods and venues where you conquered
+
+**Global Coverage**  
+From Castro District SF to Schöneberg Berlin - we map it all
+
+**Satellite & Street Views**  
+Choose your preferred map style
+
+---
+
+### 📱 Mobile-Optimized Experience
+
+**Touch Gestures**  
+- **Pinch to Zoom**: Get detailed or see the big picture
+- **Drag to Pan**: Explore different areas smoothly
+- **Double Tap**: Quick zoom to focus on specific locations
+
+**iPhone-Perfect Controls**  
+Designed specifically for gay fingers on gay phones
+
+**Responsive Performance**  
+Smooth 60fps scrolling and zooming
+
+---
+
+### 🎯 Smart Clustering System
+
+**Automatic Grouping**  
+Multiple encounters in the same area group together intelligently
+
+**Count Display**  
+Each cluster shows the exact number of encounters (because numbers matter)
+
+**Zoom-Responsive**  
+- **Zoomed Out**: Large clusters covering wide areas
+- **Zoomed In**: Smaller clusters for precise locations
+- **Street Level**: Individual encounter markers
+
+**Visual Hierarchy**  
+Larger clusters for more encounters, smaller for fewer
+
+---
+
+### 📍 Location Features
+
+**Auto-Center on Your Location**  
+Opens to your current position (with permission)
+
+**Encounter Navigation**  
+- Tap any marker to see encounter details
+- "View Full Encounter" button for complete information
+- Direct link to encounter edit page
+
+**Geographic Context**  
+See patterns in your conquest geography
+
+---
+
+### 🎮 Interactive Controls
+
+**Map Layer Options**  
+Switch between different map styles
+
+**Zoom Controls**  
+Professional + and - buttons for precise navigation
+
+**Location Services**  
+Find your current position instantly
+
+**Full Screen Mode**  
+Immersive map experience on your gayphone
+
+---
+
+### 📊 Map Analytics
+
+**Geographic Patterns**  
+Visualize where you're most active
+
+**Travel Insights**  
+See your conquest distribution across cities
+
+**Venue Analysis**  
+Identify your favorite hunting grounds
+
+**Adventure Mapping**  
+Track your legendary journey over time
+
+---
+
+### 🛡️ Privacy on the Map
+
+**Location Data**  
+Only encounters with location data appear on map
+
+**Anonymization**  
+Anonymous encounters shown with discrete markers
+
+**Offline Capable**  
+Map works without internet (with cached data)
+
+**No Tracking**  
+Your map usage never leaves your gayphone
+
+---
+
+## �💾 Backup & Data Export
+
+### ☁️ Azure Cloud Backup (RECOMMENDED)
+*Enterprise-Grade Security for Your Receipts*
+
+**Secure Cloud Storage**  
+Your data encrypted and stored in Microsoft Azure
+
+**One-Click Backup**  
+Create timestamped backups instantly from Settings
+
+**Easy Restore**  
+Select any backup to completely restore your data
+
+**Cross-Device Access**  
+Access your backups from any device, anywhere
+
+**Automatic Encryption**  
+All data encrypted in transit and at rest
+
+**File Size Display**  
+See exactly how much gay data you're storing
+
+---
+
+### 🔧 Azure Setup Instructions
+
+**Step 1: Azure Portal**  
+Create a Storage Account in your Azure subscription
+
+**Step 2: Container Creation**  
+Create a blob container (e.g., "backups") manually in Azure Portal
+
+**Step 3: SAS Token**  
+Generate a SAS token with read/write/list permissions
+
+**Step 4: App Configuration**  
+Go to Settings → Azure Backup and enter your details
+
+**Step 5: Test & Backup**  
+Test connection and start backing up your legendary data!
+
+---
+
+### 📄 JSON Export
 *For the Tech Gays*
 
 **Complete Data**  
@@ -436,11 +763,11 @@ Perfect for switching to a new gayphone
 Usually 1-5MB (your sex life is efficient)
 
 **Use Case**  
-Device migration, complete backups
+Device migration, manual backups
 
 ---
 
-### 📊 CSV Format
+### 📊 CSV Export
 *For the Excel Queens*
 
 **Spreadsheet Ready**  
@@ -457,61 +784,47 @@ External analysis, relationship counseling data
 
 ---
 
-### 🔐 Encrypted Backup
-*For the Paranoid Gays*
+### � The UPDATED Gay Backup Strategy
 
-**Password Protected**  
-AES-256 encryption with your password
-
-**Cloud Safe**  
-Encrypted files are safe for iCloud, Google Drive, Dropbox
-
-**Discrete**  
-Looks like any other encrypted file
-
-**Use Case**  
-Regular backups to cloud storage
-
----
-
-### 💾 The Gay Backup Strategy
+**Daily**  
+Use Azure cloud backup after each legendary session
 
 **Weekly**  
-Quick JSON export to secure location
+Export JSON backup to secure local storage
 
 **Monthly**  
-Encrypted backup to multiple cloud services
-
-**Quarterly**  
-Full backup with analytics reports to external drive
-
-**Annually**  
-Archive backup with year-end "best of" statistics
+CSV export for your personal analytics and year-over-year comparisons
 
 **Before Travel**  
-Backup to offline storage (airports are risky)
+Create Azure backup (accessible anywhere with internet)
 
 **Before Phone Upgrade**  
-MULTIPLE backups in MULTIPLE formats
+Azure backup + JSON export (double safety because we learned)
+
+**Pro Tip**  
+Azure backups include timestamps and file sizes for easy management
 
 ---
 
-### Backup Locations That Make Sense
+### 🚀 Why Azure Cloud Backup?
 
-**iCloud Drive**  
-Encrypted backups sync across all your Apple devices
+**Enterprise Security**  
+Same infrastructure used by Fortune 500 companies
 
-**Google Drive**  
-Free 15GB should handle years of gay data
+**Global Redundancy**  
+Your gay data replicated across multiple data centers
 
-**Dropbox**  
-Reliable but stingy with free space
+**Pay-As-You-Go**  
+Usually costs pennies per month for personal use
 
-**Email Yourself**  
-Encrypted files as email attachments (discrete AF)
+**Privacy Control**  
+Your data, your container, your encryption keys
 
-**External Drive**  
-Physical backup for the truly paranoid queens
+**Always Available**  
+Access from any device with internet connection
+
+**Professional Grade**  
+Microsoft's enterprise storage with 99.999% uptime SLA
 
 ---
 
@@ -744,4 +1057,4 @@ This gay masterpiece was built with ❤️, TypeScript, and an unhealthy obsessi
 
 ---
 
-*Help Guide | Last updated: October 2024*
+*Help Guide | Last updated: October 2025*
