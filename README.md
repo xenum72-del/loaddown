@@ -750,6 +750,46 @@ Test connection and start backing up your legendary data!
 
 ---
 
+### 🚨 Troubleshooting "Invalid Credentials" Error
+
+**Common Causes & Solutions:**
+
+**❌ Container doesn't exist**
+- Go to Azure Portal → Storage Account → Containers
+- Create the container manually (e.g., "backups")
+- Container names are case-sensitive and must match exactly
+
+**❌ SAS Token Issues**
+- Generate new SAS token in Azure Portal
+- Required permissions: Read, Write, List
+- Check expiration date (should be future date)
+- Copy the FULL token including "sv=..." prefix
+
+**❌ Storage Account Name Wrong**
+- Find correct name in Azure Portal → Storage Account → Overview
+- Must be exact (no spaces, correct spelling)
+
+**❌ Network/CORS Issues**
+- Storage Account → Settings → CORS
+- Add rule: Origins=*, Methods=GET,PUT,POST, Headers=*, Max Age=3600
+
+**📱 Phone-Specific Issues:**
+- Safari sometimes caches old credentials
+- Clear Safari cache: Settings → Safari → Clear History
+- Try private browsing mode first
+- Ensure good internet connection (not on restricted WiFi)
+
+**🔧 Quick Test Steps:**
+1. Verify container exists in Azure Portal
+2. Generate fresh SAS token (copy full string)
+3. Clear app storage: Settings → Advanced → Clear All Data
+4. Re-enter credentials and test again
+
+**💡 Pro Tip:**
+Use Azure Storage Explorer on your computer first to verify everything works before testing on phone.
+
+---
+
 ### 📄 JSON Export
 *For the Tech Gays*
 
